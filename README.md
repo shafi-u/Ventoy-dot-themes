@@ -641,4 +641,4 @@ Covers mainstream, Arch, Debian, Ubuntu, Fedora, SUSE and enterprise families, i
 
 Menu and label text uses Inter (SIL Open Font License, see `fonts/INTER-LICENSE.txt` in each theme). The dot matrix font and all artwork were made for this pack.
 
-The project is released under the MIT License (see `LICENSE`).
+Licences: code and configuration under the MIT License (`LICENSE`); artwork, icons and the dot matrix font under CC BY-SA 4.0 (`LICENSE-ART`).

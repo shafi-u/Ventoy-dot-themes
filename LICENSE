@@ -1,4 +1,4 @@
-MIT License
+MIT License (code)
 
 Copyright (c) 2026 Shafiudeen Bala
 
@@ -19,6 +19,10 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+This licence covers the code and configuration: ventoy_alias_scan.py, the
+ventoy.json files and the theme.txt files. The artwork is under CC BY-SA 4.0,
+see LICENSE-ART.
 
 The Inter font files inside each theme's fonts folder are covered by the SIL
 Open Font License, see fonts/INTER-LICENSE.txt.
