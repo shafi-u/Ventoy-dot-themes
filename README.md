@@ -10,8 +10,6 @@ A fan-made design inspired by Nothing, Teenage Engineering and Braun. Not affili
 | ![Boot Sequence](ventoy-dot-boot-sequence/preview.png)<br>**Boot Sequence** | ![Minimal OLED](ventoy-dot-minimal-oled/preview.png)<br>**Minimal OLED** |
 | ![Menu](ventoy-dot-menu/preview.png)<br>**Menu** | |
 
-I have tested the themes on real Ventoy hardware. If something looks wrong on your setup, please open an issue.
-
 ## Download
 
 Clone the repo or use Code, Download ZIP on GitHub, then copy one theme folder.
