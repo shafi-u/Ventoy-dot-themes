@@ -18,6 +18,10 @@ Get a single theme ZIP, with `SHA256SUMS.txt` to check it, from the [Releases](.
 
 ## Install
 
+**Recommended:** use [VentoyThemer 1.1.0](https://github.com/ErrorGone-YT/VentoyThemer/releases/tag/v1.1.0) (Windows and Linux builds), a free tool that installs, switches and removes Ventoy themes and manages `ventoy.json` for you. Add a theme folder or ZIP from this repo in the app. For the clean names and folder view, still use the theme's `ventoy.json` as described in steps 2 and 3 below.
+
+**Manual install:**
+
 1. Copy one theme folder, for example `ventoy-dot-glyph-core`, to `/ventoy/theme/` on the Ventoy data partition.
 2. Create the folders `Linux`, `Windows`, `Utilities` and `Other` at the top of the partition and put your ISOs in them.
 3. Copy the theme's `ventoy.json` to `/ventoy/ventoy.json`. On a 4K screen use `ventoy_4k.json` instead, renamed to `ventoy.json`.
