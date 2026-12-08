@@ -12,6 +12,10 @@ A fan-made design inspired by Nothing, Teenage Engineering and Braun. Not affili
 
 Previews are rendered by GRUB in a virtual machine. The themes have not been tested on real Ventoy hardware yet, so please open an issue if something looks wrong.
 
+## Download
+
+Get a single theme ZIP, with `SHA256SUMS.txt` to check it, from the [Releases](../../releases) page, or clone the repo and copy a theme folder.
+
 ## Install
 
 1. Copy one theme folder, for example `ventoy-dot-glyph-core`, to `/ventoy/theme/` on the Ventoy data partition.
