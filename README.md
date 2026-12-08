@@ -10,7 +10,7 @@ A fan-made design inspired by Nothing, Teenage Engineering and Braun. Not affili
 | ![Boot Sequence](ventoy-dot-boot-sequence/preview.png)<br>**Boot Sequence** | ![Minimal OLED](ventoy-dot-minimal-oled/preview.png)<br>**Minimal OLED** |
 | ![Menu](ventoy-dot-menu/preview.png)<br>**Menu** | |
 
-Previews are rendered by GRUB in a virtual machine. The themes have also been tested on real Ventoy hardware by the author. If something looks wrong on your setup, please open an issue.
+Previews are rendered by GRUB in a virtual machine. I have also tested the themes on real Ventoy hardware. If something looks wrong on your setup, please open an issue.
 
 ## Download
 
