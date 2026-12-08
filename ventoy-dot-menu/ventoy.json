@@ -1,0 +1,7075 @@
+{
+  "control": [
+    {
+      "VTOY_DEFAULT_MENU_MODE": "1"
+    },
+    {
+      "VTOY_TREE_VIEW_MENU_STYLE": "1"
+    }
+  ],
+  "theme": {
+    "file": "/ventoy/theme/ventoy-dot-menu/theme.txt",
+    "gfxmode": "1920x1080",
+    "display_mode": "GUI",
+    "ventoy_left": "4%",
+    "ventoy_top": "95%",
+    "ventoy_color": "#CFCFCF",
+    "fonts": [
+      "/ventoy/theme/ventoy-dot-menu/fonts/menu-1080.pf2",
+      "/ventoy/theme/ventoy-dot-menu/fonts/small-1080.pf2",
+      "/ventoy/theme/ventoy-dot-menu/fonts/dot-1080.pf2"
+    ]
+  },
+  "menu_alias": [
+    {
+      "dir": "/Linux",
+      "alias": "Linux"
+    },
+    {
+      "dir": "/Windows",
+      "alias": "Windows"
+    },
+    {
+      "dir": "/Utilities",
+      "alias": "Utilities"
+    },
+    {
+      "dir": "/Other",
+      "alias": "Other"
+    },
+    {
+      "image": "/Linux/AnduinOS.iso",
+      "alias": "AnduinOS"
+    },
+    {
+      "image": "/Linux/Fedora.iso",
+      "alias": "Fedora"
+    },
+    {
+      "image": "/Linux/Neon.iso",
+      "alias": "KDE neon"
+    },
+    {
+      "image": "/Linux/Omarchy.iso",
+      "alias": "Omarchy"
+    },
+    {
+      "image": "/Linux/openSUSE.iso",
+      "alias": "openSUSE"
+    },
+    {
+      "image": "/Linux/Pop!.iso",
+      "alias": "Pop!_OS"
+    },
+    {
+      "image": "/Linux/Tuxedo.iso",
+      "alias": "TUXEDO OS"
+    },
+    {
+      "image": "/Linux/Ubuntu.iso",
+      "alias": "Ubuntu"
+    },
+    {
+      "image": "/Linux/Ultramarine Gnome 44.iso",
+      "alias": "Ultramarine GNOME 44"
+    },
+    {
+      "image": "/Linux/Ultramarine KDE Plasma.iso",
+      "alias": "Ultramarine KDE Plasma"
+    },
+    {
+      "image": "/Windows/Windows 11.iso",
+      "alias": "Windows 11"
+    },
+    {
+      "image": "/Utilities/Dr.Parted.iso",
+      "alias": "Dr.Parted"
+    },
+    {
+      "image": "/Utilities/GParted.iso",
+      "alias": "GParted"
+    },
+    {
+      "image": "/Utilities/MT Partition.iso",
+      "alias": "MiniTool Partition Wizard"
+    },
+    {
+      "image": "/Utilities/System Rescue.iso",
+      "alias": "SystemRescue"
+    },
+    {
+      "image": "/Utilities/Ventoy.iso",
+      "alias": "Ventoy"
+    },
+    {
+      "image": "/Utilities/MiniTool Partition Wizard.iso",
+      "alias": "MiniTool Partition Wizard"
+    },
+    {
+      "image": "/Utilities/Clonezilla.iso",
+      "alias": "Clonezilla"
+    },
+    {
+      "image": "/Utilities/SystemRescue.iso",
+      "alias": "SystemRescue"
+    },
+    {
+      "image": "/Utilities/Hiren's BootCD.iso",
+      "alias": "Hiren's BootCD"
+    },
+    {
+      "image": "/Utilities/Memtest.iso",
+      "alias": "Memtest"
+    },
+    {
+      "image": "/Utilities/Rescatux.iso",
+      "alias": "Rescatux"
+    },
+    {
+      "image": "/Utilities/Super GRUB2 Disk.iso",
+      "alias": "Super GRUB2 Disk"
+    },
+    {
+      "image": "/Utilities/Rescuezilla.iso",
+      "alias": "Rescuezilla"
+    },
+    {
+      "image": "/Utilities/ShredOS.iso",
+      "alias": "ShredOS"
+    },
+    {
+      "image": "/Utilities/DBAN.iso",
+      "alias": "DBAN"
+    },
+    {
+      "image": "/Utilities/Ultimate Boot CD.iso",
+      "alias": "Ultimate Boot CD"
+    },
+    {
+      "image": "/Utilities/Parted Magic.iso",
+      "alias": "Parted Magic"
+    },
+    {
+      "image": "/Utilities/netboot.xyz.iso",
+      "alias": "netboot.xyz"
+    },
+    {
+      "image": "/Utilities/Medicat.iso",
+      "alias": "Medicat"
+    },
+    {
+      "image": "/Utilities/AOMEI.iso",
+      "alias": "AOMEI"
+    },
+    {
+      "image": "/Utilities/Acronis.iso",
+      "alias": "Acronis"
+    },
+    {
+      "image": "/Utilities/Macrium Reflect.iso",
+      "alias": "Macrium Reflect"
+    },
+    {
+      "image": "/Utilities/Kon-Boot.iso",
+      "alias": "Kon-Boot"
+    },
+    {
+      "image": "/Utilities/Ophcrack.iso",
+      "alias": "Ophcrack"
+    },
+    {
+      "image": "/Utilities/Boot Repair.iso",
+      "alias": "Boot Repair"
+    },
+    {
+      "image": "/Utilities/Lazesoft.iso",
+      "alias": "Lazesoft"
+    },
+    {
+      "image": "/Utilities/Paragon.iso",
+      "alias": "Paragon"
+    },
+    {
+      "image": "/Utilities/Trinity Rescue Kit.iso",
+      "alias": "Trinity Rescue Kit"
+    },
+    {
+      "image": "/Utilities/Offline NT Password.iso",
+      "alias": "Offline NT Password"
+    },
+    {
+      "image": "/Utilities/Veeam Recovery.iso",
+      "alias": "Veeam Recovery"
+    },
+    {
+      "image": "/Utilities/Bitdefender Rescue.iso",
+      "alias": "Bitdefender Rescue"
+    },
+    {
+      "image": "/Utilities/Kaspersky Rescue.iso",
+      "alias": "Kaspersky Rescue"
+    },
+    {
+      "image": "/Utilities/ESET SysRescue.iso",
+      "alias": "ESET SysRescue"
+    },
+    {
+      "image": "/Utilities/Dr.Web LiveDisk.iso",
+      "alias": "Dr.Web LiveDisk"
+    },
+    {
+      "image": "/Utilities/SpinRite.iso",
+      "alias": "SpinRite"
+    },
+    {
+      "image": "/Utilities/iPXE.iso",
+      "alias": "iPXE"
+    },
+    {
+      "image": "/Utilities/rEFInd.iso",
+      "alias": "rEFInd"
+    },
+    {
+      "image": "/Utilities/Victoria HDD.iso",
+      "alias": "Victoria HDD"
+    },
+    {
+      "image": "/Utilities/HDAT2.iso",
+      "alias": "HDAT2"
+    },
+    {
+      "image": "/Utilities/MHDD.iso",
+      "alias": "MHDD"
+    },
+    {
+      "image": "/Utilities/Gandalf Windows PE.iso",
+      "alias": "Gandalf Windows PE"
+    },
+    {
+      "image": "/Utilities/EaseUS.iso",
+      "alias": "EaseUS"
+    },
+    {
+      "image": "/Utilities/Rescue Disk.iso",
+      "alias": "Rescue Disk"
+    },
+    {
+      "image": "/Utilities/Bootable USB Tool.iso",
+      "alias": "Bootable USB Tool"
+    },
+    {
+      "image": "/Utilities/Clover.iso",
+      "alias": "Clover"
+    },
+    {
+      "image": "/Utilities/Syslinux.iso",
+      "alias": "Syslinux"
+    },
+    {
+      "image": "/Utilities/Systemback.iso",
+      "alias": "Systemback"
+    },
+    {
+      "image": "/Utilities/Toolbox.iso",
+      "alias": "Toolbox"
+    },
+    {
+      "image": "/Utilities/FOG Project.iso",
+      "alias": "FOG Project"
+    },
+    {
+      "image": "/Windows/ReviOS.iso",
+      "alias": "ReviOS"
+    },
+    {
+      "image": "/Windows/Tiny11.iso",
+      "alias": "Tiny11"
+    },
+    {
+      "image": "/Windows/Tiny10.iso",
+      "alias": "Tiny10"
+    },
+    {
+      "image": "/Windows/AtlasOS.iso",
+      "alias": "AtlasOS"
+    },
+    {
+      "image": "/Windows/Ghost Spectre.iso",
+      "alias": "Ghost Spectre"
+    },
+    {
+      "image": "/Windows/Windows X-Lite.iso",
+      "alias": "Windows X-Lite"
+    },
+    {
+      "image": "/Windows/Windows Server.iso",
+      "alias": "Windows Server"
+    },
+    {
+      "image": "/Windows/Windows XP.iso",
+      "alias": "Windows XP"
+    },
+    {
+      "image": "/Windows/Windows Vista.iso",
+      "alias": "Windows Vista"
+    },
+    {
+      "image": "/Windows/Windows 2000.iso",
+      "alias": "Windows 2000"
+    },
+    {
+      "image": "/Windows/Windows 98.iso",
+      "alias": "Windows 98"
+    },
+    {
+      "image": "/Windows/Windows PE.iso",
+      "alias": "Windows PE"
+    },
+    {
+      "image": "/Windows/Windows IoT.iso",
+      "alias": "Windows IoT"
+    },
+    {
+      "image": "/Windows/Windows 10.iso",
+      "alias": "Windows 10"
+    },
+    {
+      "image": "/Windows/Windows 8 8.1.iso",
+      "alias": "Windows 8 / 8.1"
+    },
+    {
+      "image": "/Windows/Windows 7.iso",
+      "alias": "Windows 7"
+    },
+    {
+      "image": "/Linux/Ultramarine GNOME.iso",
+      "alias": "Ultramarine GNOME"
+    },
+    {
+      "image": "/Linux/Ultramarine.iso",
+      "alias": "Ultramarine"
+    },
+    {
+      "image": "/Linux/Nobara.iso",
+      "alias": "Nobara"
+    },
+    {
+      "image": "/Linux/Bazzite DX.iso",
+      "alias": "Bazzite DX"
+    },
+    {
+      "image": "/Linux/Bazzite.iso",
+      "alias": "Bazzite"
+    },
+    {
+      "image": "/Linux/Fedora Silverblue.iso",
+      "alias": "Fedora Silverblue"
+    },
+    {
+      "image": "/Linux/Fedora Kinoite.iso",
+      "alias": "Fedora Kinoite"
+    },
+    {
+      "image": "/Linux/Fedora Sway Atomic.iso",
+      "alias": "Fedora Sway Atomic"
+    },
+    {
+      "image": "/Linux/Fedora Budgie Atomic.iso",
+      "alias": "Fedora Budgie Atomic"
+    },
+    {
+      "image": "/Linux/Bluefin.iso",
+      "alias": "Bluefin"
+    },
+    {
+      "image": "/Linux/Aurora.iso",
+      "alias": "Aurora"
+    },
+    {
+      "image": "/Linux/Universal Blue.iso",
+      "alias": "Universal Blue"
+    },
+    {
+      "image": "/Linux/Fedora CoreOS.iso",
+      "alias": "Fedora CoreOS"
+    },
+    {
+      "image": "/Linux/Fedora IoT.iso",
+      "alias": "Fedora IoT"
+    },
+    {
+      "image": "/Linux/Fedora Asahi Remix.iso",
+      "alias": "Fedora Asahi Remix"
+    },
+    {
+      "image": "/Linux/Fedora Server.iso",
+      "alias": "Fedora Server"
+    },
+    {
+      "image": "/Linux/secureblue.iso",
+      "alias": "secureblue"
+    },
+    {
+      "image": "/Linux/wayblue.iso",
+      "alias": "wayblue"
+    },
+    {
+      "image": "/Linux/COSMIC Atomic.iso",
+      "alias": "COSMIC Atomic"
+    },
+    {
+      "image": "/Linux/RakuOS.iso",
+      "alias": "RakuOS"
+    },
+    {
+      "image": "/Linux/Anatase.iso",
+      "alias": "Anatase"
+    },
+    {
+      "image": "/Linux/bootc image.iso",
+      "alias": "bootc image"
+    },
+    {
+      "image": "/Linux/Ubuntu Touch.iso",
+      "alias": "Ubuntu Touch"
+    },
+    {
+      "image": "/Linux/Ubuntu Sway.iso",
+      "alias": "Ubuntu Sway"
+    },
+    {
+      "image": "/Linux/Ubuntu Lomiri.iso",
+      "alias": "Ubuntu Lomiri"
+    },
+    {
+      "image": "/Linux/Ubuntu Core.iso",
+      "alias": "Ubuntu Core"
+    },
+    {
+      "image": "/Linux/Ubuntu DDE.iso",
+      "alias": "Ubuntu DDE"
+    },
+    {
+      "image": "/Linux/Ubuntu Server.iso",
+      "alias": "Ubuntu Server"
+    },
+    {
+      "image": "/Linux/Ubuntu Pro.iso",
+      "alias": "Ubuntu Pro"
+    },
+    {
+      "image": "/Linux/Ubuntu Budgie.iso",
+      "alias": "Ubuntu Budgie"
+    },
+    {
+      "image": "/Linux/Ubuntu Studio.iso",
+      "alias": "Ubuntu Studio"
+    },
+    {
+      "image": "/Linux/Ubuntu Kylin.iso",
+      "alias": "Ubuntu Kylin"
+    },
+    {
+      "image": "/Linux/Edubuntu.iso",
+      "alias": "Edubuntu"
+    },
+    {
+      "image": "/Linux/Ubuntu MATE.iso",
+      "alias": "Ubuntu MATE"
+    },
+    {
+      "image": "/Linux/Ubuntu Unity.iso",
+      "alias": "Ubuntu Unity"
+    },
+    {
+      "image": "/Linux/Ubuntu Cinnamon.iso",
+      "alias": "Ubuntu Cinnamon"
+    },
+    {
+      "image": "/Linux/Kubuntu.iso",
+      "alias": "Kubuntu"
+    },
+    {
+      "image": "/Linux/Xubuntu.iso",
+      "alias": "Xubuntu"
+    },
+    {
+      "image": "/Linux/Lubuntu.iso",
+      "alias": "Lubuntu"
+    },
+    {
+      "image": "/Linux/Rhino Linux.iso",
+      "alias": "Rhino Linux"
+    },
+    {
+      "image": "/Linux/TUXEDO OS.iso",
+      "alias": "TUXEDO OS"
+    },
+    {
+      "image": "/Linux/Pop!_OS.iso",
+      "alias": "Pop!_OS"
+    },
+    {
+      "image": "/Linux/KDE neon.iso",
+      "alias": "KDE neon"
+    },
+    {
+      "image": "/Linux/Zorin OS.iso",
+      "alias": "Zorin OS"
+    },
+    {
+      "image": "/Linux/elementary OS.iso",
+      "alias": "elementary OS"
+    },
+    {
+      "image": "/Linux/LMDE.iso",
+      "alias": "LMDE"
+    },
+    {
+      "image": "/Linux/Linux Mint.iso",
+      "alias": "Linux Mint"
+    },
+    {
+      "image": "/Linux/MX Linux.iso",
+      "alias": "MX Linux"
+    },
+    {
+      "image": "/Linux/SpiralLinux.iso",
+      "alias": "SpiralLinux"
+    },
+    {
+      "image": "/Linux/deepin.iso",
+      "alias": "deepin"
+    },
+    {
+      "image": "/Linux/Kali Linux.iso",
+      "alias": "Kali Linux"
+    },
+    {
+      "image": "/Linux/Parrot OS.iso",
+      "alias": "Parrot OS"
+    },
+    {
+      "image": "/Linux/SteamOS.iso",
+      "alias": "SteamOS"
+    },
+    {
+      "image": "/Linux/blendOS.iso",
+      "alias": "blendOS"
+    },
+    {
+      "image": "/Linux/siduction.iso",
+      "alias": "siduction"
+    },
+    {
+      "image": "/Linux/BunsenLabs.iso",
+      "alias": "BunsenLabs"
+    },
+    {
+      "image": "/Linux/Netrunner.iso",
+      "alias": "Netrunner"
+    },
+    {
+      "image": "/Linux/Knoppix.iso",
+      "alias": "Knoppix"
+    },
+    {
+      "image": "/Linux/Grml.iso",
+      "alias": "Grml"
+    },
+    {
+      "image": "/Linux/Finnix.iso",
+      "alias": "Finnix"
+    },
+    {
+      "image": "/Linux/SolydXK.iso",
+      "alias": "SolydXK"
+    },
+    {
+      "image": "/Linux/Whonix.iso",
+      "alias": "Whonix"
+    },
+    {
+      "image": "/Linux/Tsurugi.iso",
+      "alias": "Tsurugi"
+    },
+    {
+      "image": "/Linux/CAINE.iso",
+      "alias": "CAINE"
+    },
+    {
+      "image": "/Linux/DEFT.iso",
+      "alias": "DEFT"
+    },
+    {
+      "image": "/Linux/DragonOS.iso",
+      "alias": "DragonOS"
+    },
+    {
+      "image": "/Linux/MakuluLinux.iso",
+      "alias": "MakuluLinux"
+    },
+    {
+      "image": "/Linux/LXLE.iso",
+      "alias": "LXLE"
+    },
+    {
+      "image": "/Linux/Septor.iso",
+      "alias": "Septor"
+    },
+    {
+      "image": "/Linux/Linuxfx.iso",
+      "alias": "Linuxfx"
+    },
+    {
+      "image": "/Linux/Armbian.iso",
+      "alias": "Armbian"
+    },
+    {
+      "image": "/Linux/Mobian.iso",
+      "alias": "Mobian"
+    },
+    {
+      "image": "/Linux/postmarketOS.iso",
+      "alias": "postmarketOS"
+    },
+    {
+      "image": "/Linux/HamoniKR.iso",
+      "alias": "HamoniKR"
+    },
+    {
+      "image": "/Linux/Univention.iso",
+      "alias": "Univention"
+    },
+    {
+      "image": "/Linux/Zentyal.iso",
+      "alias": "Zentyal"
+    },
+    {
+      "image": "/Linux/VyOS.iso",
+      "alias": "VyOS"
+    },
+    {
+      "image": "/Linux/Volumio.iso",
+      "alias": "Volumio"
+    },
+    {
+      "image": "/Linux/DietPi.iso",
+      "alias": "DietPi"
+    },
+    {
+      "image": "/Linux/Home Assistant OS.iso",
+      "alias": "Home Assistant OS"
+    },
+    {
+      "image": "/Linux/OpenWrt.iso",
+      "alias": "OpenWrt"
+    },
+    {
+      "image": "/Linux/LibreELEC.iso",
+      "alias": "LibreELEC"
+    },
+    {
+      "image": "/Linux/OSMC.iso",
+      "alias": "OSMC"
+    },
+    {
+      "image": "/Linux/CoreELEC.iso",
+      "alias": "CoreELEC"
+    },
+    {
+      "image": "/Linux/moOde.iso",
+      "alias": "moOde"
+    },
+    {
+      "image": "/Linux/EmuELEC.iso",
+      "alias": "EmuELEC"
+    },
+    {
+      "image": "/Linux/ROCKNIX.iso",
+      "alias": "ROCKNIX"
+    },
+    {
+      "image": "/Linux/AV Linux.iso",
+      "alias": "AV Linux"
+    },
+    {
+      "image": "/Linux/openKylin.iso",
+      "alias": "openKylin"
+    },
+    {
+      "image": "/Linux/UOS.iso",
+      "alias": "UOS"
+    },
+    {
+      "image": "/Linux/Boot-Repair-Disk.iso",
+      "alias": "Boot-Repair-Disk"
+    },
+    {
+      "image": "/Linux/Wifislax.iso",
+      "alias": "Wifislax"
+    },
+    {
+      "image": "/Linux/Webconverger.iso",
+      "alias": "Webconverger"
+    },
+    {
+      "image": "/Linux/Linspire.iso",
+      "alias": "Linspire"
+    },
+    {
+      "image": "/Linux/Astra Linux.iso",
+      "alias": "Astra Linux"
+    },
+    {
+      "image": "/Linux/Debian.iso",
+      "alias": "Debian"
+    },
+    {
+      "image": "/Linux/BlackArch.iso",
+      "alias": "BlackArch"
+    },
+    {
+      "image": "/Linux/EndeavourOS.iso",
+      "alias": "EndeavourOS"
+    },
+    {
+      "image": "/Linux/Manjaro.iso",
+      "alias": "Manjaro"
+    },
+    {
+      "image": "/Linux/CachyOS.iso",
+      "alias": "CachyOS"
+    },
+    {
+      "image": "/Linux/Garuda Linux.iso",
+      "alias": "Garuda Linux"
+    },
+    {
+      "image": "/Linux/Archcraft.iso",
+      "alias": "Archcraft"
+    },
+    {
+      "image": "/Linux/ArchBang.iso",
+      "alias": "ArchBang"
+    },
+    {
+      "image": "/Linux/ArchLabs.iso",
+      "alias": "ArchLabs"
+    },
+    {
+      "image": "/Linux/Bluestar.iso",
+      "alias": "Bluestar"
+    },
+    {
+      "image": "/Linux/Parabola.iso",
+      "alias": "Parabola"
+    },
+    {
+      "image": "/Linux/Hyperbola.iso",
+      "alias": "Hyperbola"
+    },
+    {
+      "image": "/Linux/BigLinux.iso",
+      "alias": "BigLinux"
+    },
+    {
+      "image": "/Linux/Mabox.iso",
+      "alias": "Mabox"
+    },
+    {
+      "image": "/Linux/Archman.iso",
+      "alias": "Archman"
+    },
+    {
+      "image": "/Linux/XeroLinux.iso",
+      "alias": "XeroLinux"
+    },
+    {
+      "image": "/Linux/Chakra.iso",
+      "alias": "Chakra"
+    },
+    {
+      "image": "/Linux/instantOS.iso",
+      "alias": "instantOS"
+    },
+    {
+      "image": "/Linux/Obarun.iso",
+      "alias": "Obarun"
+    },
+    {
+      "image": "/Linux/Namib.iso",
+      "alias": "Namib"
+    },
+    {
+      "image": "/Linux/Ctlos.iso",
+      "alias": "Ctlos"
+    },
+    {
+      "image": "/Linux/ArchEx.iso",
+      "alias": "ArchEx"
+    },
+    {
+      "image": "/Linux/Bigocean.iso",
+      "alias": "Bigocean"
+    },
+    {
+      "image": "/Linux/Hyprarch.iso",
+      "alias": "Hyprarch"
+    },
+    {
+      "image": "/Linux/RebornOS Fenix.iso",
+      "alias": "RebornOS Fenix"
+    },
+    {
+      "image": "/Linux/Crystal Linux.iso",
+      "alias": "Crystal Linux"
+    },
+    {
+      "image": "/Linux/ArchBox.iso",
+      "alias": "ArchBox"
+    },
+    {
+      "image": "/Linux/Arkane Linux.iso",
+      "alias": "Arkane Linux"
+    },
+    {
+      "image": "/Linux/Ataraxia Linux.iso",
+      "alias": "Ataraxia Linux"
+    },
+    {
+      "image": "/Linux/Arch Linux.iso",
+      "alias": "Arch Linux"
+    },
+    {
+      "image": "/Linux/openSUSE Aeon.iso",
+      "alias": "openSUSE Aeon"
+    },
+    {
+      "image": "/Linux/openSUSE Kalpa.iso",
+      "alias": "openSUSE Kalpa"
+    },
+    {
+      "image": "/Linux/openSUSE MicroOS.iso",
+      "alias": "openSUSE MicroOS"
+    },
+    {
+      "image": "/Linux/openSUSE Leap Micro.iso",
+      "alias": "openSUSE Leap Micro"
+    },
+    {
+      "image": "/Linux/openSUSE Slowroll.iso",
+      "alias": "openSUSE Slowroll"
+    },
+    {
+      "image": "/Linux/SUSE Linux Enterprise.iso",
+      "alias": "SUSE Linux Enterprise"
+    },
+    {
+      "image": "/Linux/openSUSE Tumbleweed.iso",
+      "alias": "openSUSE Tumbleweed"
+    },
+    {
+      "image": "/Linux/openSUSE Leap.iso",
+      "alias": "openSUSE Leap"
+    },
+    {
+      "image": "/Linux/TencentOS.iso",
+      "alias": "TencentOS"
+    },
+    {
+      "image": "/Linux/CentOS Stream.iso",
+      "alias": "CentOS Stream"
+    },
+    {
+      "image": "/Linux/CentOS.iso",
+      "alias": "CentOS"
+    },
+    {
+      "image": "/Linux/Scientific Linux.iso",
+      "alias": "Scientific Linux"
+    },
+    {
+      "image": "/Linux/Amazon Linux.iso",
+      "alias": "Amazon Linux"
+    },
+    {
+      "image": "/Linux/openEuler.iso",
+      "alias": "openEuler"
+    },
+    {
+      "image": "/Linux/Anolis OS.iso",
+      "alias": "Anolis OS"
+    },
+    {
+      "image": "/Linux/EuroLinux.iso",
+      "alias": "EuroLinux"
+    },
+    {
+      "image": "/Linux/ROSA Linux.iso",
+      "alias": "ROSA Linux"
+    },
+    {
+      "image": "/Linux/ALT Linux.iso",
+      "alias": "ALT Linux"
+    },
+    {
+      "image": "/Linux/VMware Photon OS.iso",
+      "alias": "VMware Photon OS"
+    },
+    {
+      "image": "/Linux/Azure Linux.iso",
+      "alias": "Azure Linux"
+    },
+    {
+      "image": "/Linux/NavyLinux.iso",
+      "alias": "NavyLinux"
+    },
+    {
+      "image": "/Linux/ClearOS.iso",
+      "alias": "ClearOS"
+    },
+    {
+      "image": "/Linux/NethServer.iso",
+      "alias": "NethServer"
+    },
+    {
+      "image": "/Linux/Rockstor.iso",
+      "alias": "Rockstor"
+    },
+    {
+      "image": "/Linux/IPFire.iso",
+      "alias": "IPFire"
+    },
+    {
+      "image": "/Linux/Springdale Linux.iso",
+      "alias": "Springdale Linux"
+    },
+    {
+      "image": "/Linux/RED OS.iso",
+      "alias": "RED OS"
+    },
+    {
+      "image": "/Linux/AlmaLinux Kitten.iso",
+      "alias": "AlmaLinux Kitten"
+    },
+    {
+      "image": "/Linux/VzLinux.iso",
+      "alias": "VzLinux"
+    },
+    {
+      "image": "/Linux/AlmaLinux.iso",
+      "alias": "AlmaLinux"
+    },
+    {
+      "image": "/Linux/Rocky Linux.iso",
+      "alias": "Rocky Linux"
+    },
+    {
+      "image": "/Linux/Oracle Linux.iso",
+      "alias": "Oracle Linux"
+    },
+    {
+      "image": "/Linux/Red Hat Enterprise Linux.iso",
+      "alias": "Red Hat Enterprise Linux"
+    },
+    {
+      "image": "/Linux/Gentoo.iso",
+      "alias": "Gentoo"
+    },
+    {
+      "image": "/Linux/Void Linux.iso",
+      "alias": "Void Linux"
+    },
+    {
+      "image": "/Linux/Solus.iso",
+      "alias": "Solus"
+    },
+    {
+      "image": "/Linux/Clear Linux.iso",
+      "alias": "Clear Linux"
+    },
+    {
+      "image": "/Linux/NixOS.iso",
+      "alias": "NixOS"
+    },
+    {
+      "image": "/Linux/Cutefish OS.iso",
+      "alias": "Cutefish OS"
+    },
+    {
+      "image": "/Linux/LordOS.iso",
+      "alias": "LordOS"
+    },
+    {
+      "image": "/Linux/Peppermint OS.iso",
+      "alias": "Peppermint OS"
+    },
+    {
+      "image": "/Linux/Q4OS.iso",
+      "alias": "Q4OS"
+    },
+    {
+      "image": "/Linux/Bodhi Linux.iso",
+      "alias": "Bodhi Linux"
+    },
+    {
+      "image": "/Linux/antiX.iso",
+      "alias": "antiX"
+    },
+    {
+      "image": "/Linux/SparkyLinux.iso",
+      "alias": "SparkyLinux"
+    },
+    {
+      "image": "/Linux/Devuan.iso",
+      "alias": "Devuan"
+    },
+    {
+      "image": "/Linux/Kodachi.iso",
+      "alias": "Kodachi"
+    },
+    {
+      "image": "/Linux/PureOS.iso",
+      "alias": "PureOS"
+    },
+    {
+      "image": "/Linux/Trisquel.iso",
+      "alias": "Trisquel"
+    },
+    {
+      "image": "/Linux/Raspberry Pi OS.iso",
+      "alias": "Raspberry Pi OS"
+    },
+    {
+      "image": "/Linux/Nitrux.iso",
+      "alias": "Nitrux"
+    },
+    {
+      "image": "/Linux/Linux Lite.iso",
+      "alias": "Linux Lite"
+    },
+    {
+      "image": "/Linux/Vanilla OS.iso",
+      "alias": "Vanilla OS"
+    },
+    {
+      "image": "/Linux/Chimera Linux.iso",
+      "alias": "Chimera Linux"
+    },
+    {
+      "image": "/Linux/ChimeraOS.iso",
+      "alias": "ChimeraOS"
+    },
+    {
+      "image": "/Linux/Artix Linux.iso",
+      "alias": "Artix Linux"
+    },
+    {
+      "image": "/Linux/ArcoLinux.iso",
+      "alias": "ArcoLinux"
+    },
+    {
+      "image": "/Linux/PCLinuxOS.iso",
+      "alias": "PCLinuxOS"
+    },
+    {
+      "image": "/Linux/Mageia.iso",
+      "alias": "Mageia"
+    },
+    {
+      "image": "/Linux/OpenMandriva.iso",
+      "alias": "OpenMandriva"
+    },
+    {
+      "image": "/Linux/Slackware.iso",
+      "alias": "Slackware"
+    },
+    {
+      "image": "/Linux/Slax.iso",
+      "alias": "Slax"
+    },
+    {
+      "image": "/Linux/Alpine Linux.iso",
+      "alias": "Alpine Linux"
+    },
+    {
+      "image": "/Linux/Tiny Core.iso",
+      "alias": "Tiny Core"
+    },
+    {
+      "image": "/Linux/Puppy Linux.iso",
+      "alias": "Puppy Linux"
+    },
+    {
+      "image": "/Linux/Tails.iso",
+      "alias": "Tails"
+    },
+    {
+      "image": "/Linux/Qubes OS.iso",
+      "alias": "Qubes OS"
+    },
+    {
+      "image": "/Linux/RebornOS.iso",
+      "alias": "RebornOS"
+    },
+    {
+      "image": "/Linux/Athena OS.iso",
+      "alias": "Athena OS"
+    },
+    {
+      "image": "/Linux/Pentoo.iso",
+      "alias": "Pentoo"
+    },
+    {
+      "image": "/Linux/BackBox.iso",
+      "alias": "BackBox"
+    },
+    {
+      "image": "/Linux/Kaisen Linux.iso",
+      "alias": "Kaisen Linux"
+    },
+    {
+      "image": "/Linux/Elive.iso",
+      "alias": "Elive"
+    },
+    {
+      "image": "/Linux/GNOME OS.iso",
+      "alias": "GNOME OS"
+    },
+    {
+      "image": "/Linux/Pardus.iso",
+      "alias": "Pardus"
+    },
+    {
+      "image": "/Linux/Feren OS.iso",
+      "alias": "Feren OS"
+    },
+    {
+      "image": "/Linux/Voyager Linux.iso",
+      "alias": "Voyager Linux"
+    },
+    {
+      "image": "/Linux/Regata OS.iso",
+      "alias": "Regata OS"
+    },
+    {
+      "image": "/Linux/Salix.iso",
+      "alias": "Salix"
+    },
+    {
+      "image": "/Linux/Zenwalk.iso",
+      "alias": "Zenwalk"
+    },
+    {
+      "image": "/Linux/Emmabuntus.iso",
+      "alias": "Emmabuntus"
+    },
+    {
+      "image": "/Linux/HoloISO.iso",
+      "alias": "HoloISO"
+    },
+    {
+      "image": "/Linux/Batocera.iso",
+      "alias": "Batocera"
+    },
+    {
+      "image": "/Linux/Recalbox.iso",
+      "alias": "Recalbox"
+    },
+    {
+      "image": "/Linux/RetroPie.iso",
+      "alias": "RetroPie"
+    },
+    {
+      "image": "/Linux/Lakka.iso",
+      "alias": "Lakka"
+    },
+    {
+      "image": "/Other/FreeBSD.iso",
+      "alias": "FreeBSD"
+    },
+    {
+      "image": "/Other/OpenBSD.iso",
+      "alias": "OpenBSD"
+    },
+    {
+      "image": "/Other/NetBSD.iso",
+      "alias": "NetBSD"
+    },
+    {
+      "image": "/Other/GhostBSD.iso",
+      "alias": "GhostBSD"
+    },
+    {
+      "image": "/Other/Proxmox Backup.iso",
+      "alias": "Proxmox Backup"
+    },
+    {
+      "image": "/Other/Proxmox Mail Gateway.iso",
+      "alias": "Proxmox Mail Gateway"
+    },
+    {
+      "image": "/Other/Proxmox VE.iso",
+      "alias": "Proxmox VE"
+    },
+    {
+      "image": "/Other/TrueNAS.iso",
+      "alias": "TrueNAS"
+    },
+    {
+      "image": "/Other/OPNsense.iso",
+      "alias": "OPNsense"
+    },
+    {
+      "image": "/Other/pfSense.iso",
+      "alias": "pfSense"
+    },
+    {
+      "image": "/Other/openmediavault.iso",
+      "alias": "openmediavault"
+    },
+    {
+      "image": "/Other/macOS Hackintosh.iso",
+      "alias": "macOS / Hackintosh"
+    },
+    {
+      "image": "/Other/VMware ESXi.iso",
+      "alias": "VMware ESXi"
+    },
+    {
+      "image": "/Other/XCP-ng.iso",
+      "alias": "XCP-ng"
+    },
+    {
+      "image": "/Other/Unraid.iso",
+      "alias": "Unraid"
+    },
+    {
+      "image": "/Other/DragonFly BSD.iso",
+      "alias": "DragonFly BSD"
+    },
+    {
+      "image": "/Other/MidnightBSD.iso",
+      "alias": "MidnightBSD"
+    },
+    {
+      "image": "/Other/NomadBSD.iso",
+      "alias": "NomadBSD"
+    },
+    {
+      "image": "/Other/HardenedBSD.iso",
+      "alias": "HardenedBSD"
+    },
+    {
+      "image": "/Other/XigmaNAS.iso",
+      "alias": "XigmaNAS"
+    },
+    {
+      "image": "/Other/helloSystem.iso",
+      "alias": "helloSystem"
+    },
+    {
+      "image": "/Other/FuryBSD.iso",
+      "alias": "FuryBSD"
+    },
+    {
+      "image": "/Other/OpenIndiana.iso",
+      "alias": "OpenIndiana"
+    },
+    {
+      "image": "/Other/OmniOS.iso",
+      "alias": "OmniOS"
+    },
+    {
+      "image": "/Other/illumos.iso",
+      "alias": "illumos"
+    },
+    {
+      "image": "/Other/Oracle Solaris.iso",
+      "alias": "Oracle Solaris"
+    },
+    {
+      "image": "/Other/MINIX.iso",
+      "alias": "MINIX"
+    },
+    {
+      "image": "/Other/Plan 9.iso",
+      "alias": "Plan 9"
+    },
+    {
+      "image": "/Other/Redox OS.iso",
+      "alias": "Redox OS"
+    },
+    {
+      "image": "/Other/SerenityOS.iso",
+      "alias": "SerenityOS"
+    },
+    {
+      "image": "/Other/TempleOS.iso",
+      "alias": "TempleOS"
+    },
+    {
+      "image": "/Other/KolibriOS.iso",
+      "alias": "KolibriOS"
+    },
+    {
+      "image": "/Other/AROS.iso",
+      "alias": "AROS"
+    },
+    {
+      "image": "/Other/MenuetOS.iso",
+      "alias": "MenuetOS"
+    },
+    {
+      "image": "/Other/Genode.iso",
+      "alias": "Genode"
+    },
+    {
+      "image": "/Other/GNU Hurd.iso",
+      "alias": "GNU Hurd"
+    },
+    {
+      "image": "/Other/Sculpt OS.iso",
+      "alias": "Sculpt OS"
+    },
+    {
+      "image": "/Other/BSD (generic).iso",
+      "alias": "BSD (generic)"
+    },
+    {
+      "image": "/Other/Hyper-V Server.iso",
+      "alias": "Hyper-V Server"
+    },
+    {
+      "image": "/Other/VMware vSphere.iso",
+      "alias": "VMware vSphere"
+    },
+    {
+      "image": "/Other/Windows Recovery.iso",
+      "alias": "Windows Recovery"
+    },
+    {
+      "image": "/Other/Sophos.iso",
+      "alias": "Sophos"
+    },
+    {
+      "image": "/Other/Endian.iso",
+      "alias": "Endian"
+    },
+    {
+      "image": "/Other/Untangle.iso",
+      "alias": "Untangle"
+    },
+    {
+      "image": "/Other/FreeDOS.iso",
+      "alias": "FreeDOS"
+    },
+    {
+      "image": "/Other/ReactOS.iso",
+      "alias": "ReactOS"
+    },
+    {
+      "image": "/Other/Haiku.iso",
+      "alias": "Haiku"
+    },
+    {
+      "image": "/Other/FydeOS.iso",
+      "alias": "FydeOS"
+    },
+    {
+      "image": "/Other/ChromeOS Flex.iso",
+      "alias": "ChromeOS Flex"
+    },
+    {
+      "image": "/Other/CloudReady.iso",
+      "alias": "CloudReady"
+    },
+    {
+      "image": "/Other/Chromium OS.iso",
+      "alias": "Chromium OS"
+    },
+    {
+      "image": "/Other/Brunch (ChromeOS).iso",
+      "alias": "Brunch (ChromeOS)"
+    },
+    {
+      "image": "/Other/ChromeOS.iso",
+      "alias": "ChromeOS"
+    },
+    {
+      "image": "/Other/BlissOS.iso",
+      "alias": "BlissOS"
+    },
+    {
+      "image": "/Other/PrimeOS.iso",
+      "alias": "PrimeOS"
+    },
+    {
+      "image": "/Other/Android x86.iso",
+      "alias": "Android x86"
+    },
+    {
+      "image": "/Linux/GNU Guix.iso",
+      "alias": "GNU Guix"
+    },
+    {
+      "image": "/Linux/Slackel.iso",
+      "alias": "Slackel"
+    },
+    {
+      "image": "/Linux/Absolute Linux.iso",
+      "alias": "Absolute Linux"
+    },
+    {
+      "image": "/Linux/Porteus.iso",
+      "alias": "Porteus"
+    },
+    {
+      "image": "/Linux/CRUX.iso",
+      "alias": "CRUX"
+    },
+    {
+      "image": "/Linux/Dragora.iso",
+      "alias": "Dragora"
+    },
+    {
+      "image": "/Linux/GoboLinux.iso",
+      "alias": "GoboLinux"
+    },
+    {
+      "image": "/Linux/KaOS.iso",
+      "alias": "KaOS"
+    },
+    {
+      "image": "/Linux/Linux From Scratch.iso",
+      "alias": "Linux From Scratch"
+    },
+    {
+      "image": "/Linux/Bedrock Linux.iso",
+      "alias": "Bedrock Linux"
+    },
+    {
+      "image": "/Linux/Damn Small Linux.iso",
+      "alias": "Damn Small Linux"
+    },
+    {
+      "image": "/Linux/SliTaz.iso",
+      "alias": "SliTaz"
+    },
+    {
+      "image": "/Linux/Sabayon.iso",
+      "alias": "Sabayon"
+    },
+    {
+      "image": "/Linux/Calculate Linux.iso",
+      "alias": "Calculate Linux"
+    },
+    {
+      "image": "/Linux/Redcore.iso",
+      "alias": "Redcore"
+    },
+    {
+      "image": "/Linux/Funtoo.iso",
+      "alias": "Funtoo"
+    },
+    {
+      "image": "/Linux/NuTyX.iso",
+      "alias": "NuTyX"
+    },
+    {
+      "image": "/Linux/Adelie Linux.iso",
+      "alias": "Adelie Linux"
+    },
+    {
+      "image": "/Linux/Venom Linux.iso",
+      "alias": "Venom Linux"
+    },
+    {
+      "image": "/Linux/ExTiX.iso",
+      "alias": "ExTiX"
+    },
+    {
+      "image": "/Linux/Black Panther OS.iso",
+      "alias": "Black Panther OS"
+    },
+    {
+      "image": "/Linux/Black Lab Linux.iso",
+      "alias": "Black Lab Linux"
+    },
+    {
+      "image": "/Linux/Drauger OS.iso",
+      "alias": "Drauger OS"
+    },
+    {
+      "image": "/Linux/Endless OS.iso",
+      "alias": "Endless OS"
+    },
+    {
+      "image": "/Linux/Murena eOS.iso",
+      "alias": "Murena /e/OS"
+    },
+    {
+      "image": "/Linux/rlxos.iso",
+      "alias": "rlxos"
+    },
+    {
+      "image": "/Linux/iodeOS.iso",
+      "alias": "iodeOS"
+    },
+    {
+      "image": "/Linux/KDE Linux.iso",
+      "alias": "KDE Linux"
+    },
+    {
+      "image": "/Linux/AerynOS.iso",
+      "alias": "AerynOS"
+    },
+    {
+      "image": "/Linux/ParticleOS.iso",
+      "alias": "ParticleOS"
+    },
+    {
+      "image": "/Linux/Talos Linux.iso",
+      "alias": "Talos Linux"
+    },
+    {
+      "image": "/Linux/Flatcar.iso",
+      "alias": "Flatcar"
+    },
+    {
+      "image": "/Linux/Kairos.iso",
+      "alias": "Kairos"
+    },
+    {
+      "image": "/Linux/Bottlerocket.iso",
+      "alias": "Bottlerocket"
+    },
+    {
+      "image": "/Linux/RancherOS.iso",
+      "alias": "RancherOS"
+    },
+    {
+      "image": "/Linux/Harvester.iso",
+      "alias": "Harvester"
+    },
+    {
+      "image": "/Linux/oVirt.iso",
+      "alias": "oVirt"
+    },
+    {
+      "image": "/Linux/SmartOS.iso",
+      "alias": "SmartOS"
+    },
+    {
+      "image": "/Linux/ZimaOS.iso",
+      "alias": "ZimaOS"
+    },
+    {
+      "image": "/Linux/CasaOS.iso",
+      "alias": "CasaOS"
+    },
+    {
+      "image": "/Linux/YunoHost.iso",
+      "alias": "YunoHost"
+    },
+    {
+      "image": "/Linux/umbrelOS.iso",
+      "alias": "umbrelOS"
+    },
+    {
+      "image": "/Linux/Cloud Linux.iso",
+      "alias": "Cloud Linux"
+    },
+    {
+      "image": "/Linux/Pearl Linux.iso",
+      "alias": "Pearl Linux"
+    },
+    {
+      "image": "/Linux/Zephix.iso",
+      "alias": "Zephix"
+    },
+    {
+      "image": "/Linux/Tribblix.iso",
+      "alias": "Tribblix"
+    }
+  ],
+  "menu_class": [
+    {
+      "dir": "/Linux",
+      "class": "folder-linux"
+    },
+    {
+      "dir": "/Windows",
+      "class": "folder-windows"
+    },
+    {
+      "dir": "/Utilities",
+      "class": "folder-utilities"
+    },
+    {
+      "dir": "/Other",
+      "class": "folder-other"
+    },
+    {
+      "key": "Dr.Parted",
+      "class": "drparted"
+    },
+    {
+      "key": "Dr Parted",
+      "class": "drparted"
+    },
+    {
+      "key": "DrParted",
+      "class": "drparted"
+    },
+    {
+      "key": "drparted",
+      "class": "drparted"
+    },
+    {
+      "key": "dr.parted",
+      "class": "drparted"
+    },
+    {
+      "key": "GParted",
+      "class": "gparted"
+    },
+    {
+      "key": "gparted",
+      "class": "gparted"
+    },
+    {
+      "key": "Gparted",
+      "class": "gparted"
+    },
+    {
+      "key": "MT Partition",
+      "class": "partitionwizard"
+    },
+    {
+      "key": "MT_Partition",
+      "class": "partitionwizard"
+    },
+    {
+      "key": "MT-Partition",
+      "class": "partitionwizard"
+    },
+    {
+      "key": "Partition Wizard",
+      "class": "partitionwizard"
+    },
+    {
+      "key": "PartitionWizard",
+      "class": "partitionwizard"
+    },
+    {
+      "key": "partitionwizard",
+      "class": "partitionwizard"
+    },
+    {
+      "key": "MiniTool",
+      "class": "partitionwizard"
+    },
+    {
+      "key": "Minitool",
+      "class": "partitionwizard"
+    },
+    {
+      "key": "pwhe",
+      "class": "partitionwizard"
+    },
+    {
+      "key": "pwfree",
+      "class": "partitionwizard"
+    },
+    {
+      "key": "Clonezilla",
+      "class": "clonezilla"
+    },
+    {
+      "key": "clonezilla",
+      "class": "clonezilla"
+    },
+    {
+      "key": "CloneZilla",
+      "class": "clonezilla"
+    },
+    {
+      "key": "System Rescue",
+      "class": "systemrescue"
+    },
+    {
+      "key": "SystemRescue",
+      "class": "systemrescue"
+    },
+    {
+      "key": "systemrescue",
+      "class": "systemrescue"
+    },
+    {
+      "key": "System_Rescue",
+      "class": "systemrescue"
+    },
+    {
+      "key": "System-Rescue",
+      "class": "systemrescue"
+    },
+    {
+      "key": "sysrescue",
+      "class": "systemrescue"
+    },
+    {
+      "key": "SysRescue",
+      "class": "systemrescue"
+    },
+    {
+      "key": "HBCD",
+      "class": "hirensbootcd"
+    },
+    {
+      "key": "Hiren",
+      "class": "hirensbootcd"
+    },
+    {
+      "key": "hiren",
+      "class": "hirensbootcd"
+    },
+    {
+      "key": "MemTest",
+      "class": "memtest"
+    },
+    {
+      "key": "Memtest",
+      "class": "memtest"
+    },
+    {
+      "key": "memtest",
+      "class": "memtest"
+    },
+    {
+      "key": "mt86",
+      "class": "memtest"
+    },
+    {
+      "key": "Rescatux",
+      "class": "rescatux"
+    },
+    {
+      "key": "rescatux",
+      "class": "rescatux"
+    },
+    {
+      "key": "SuperGrub",
+      "class": "supergrubdisk"
+    },
+    {
+      "key": "Super Grub",
+      "class": "supergrubdisk"
+    },
+    {
+      "key": "supergrub",
+      "class": "supergrubdisk"
+    },
+    {
+      "key": "super_grub",
+      "class": "supergrubdisk"
+    },
+    {
+      "key": "Super_Grub",
+      "class": "supergrubdisk"
+    },
+    {
+      "key": "sgd_",
+      "class": "supergrubdisk"
+    },
+    {
+      "key": "Rescuezilla",
+      "class": "rescuezilla"
+    },
+    {
+      "key": "rescuezilla",
+      "class": "rescuezilla"
+    },
+    {
+      "key": "RedoRescue",
+      "class": "rescuezilla"
+    },
+    {
+      "key": "redorescue",
+      "class": "rescuezilla"
+    },
+    {
+      "key": "ShredOS",
+      "class": "shredos"
+    },
+    {
+      "key": "shredos",
+      "class": "shredos"
+    },
+    {
+      "key": "DBAN",
+      "class": "dban"
+    },
+    {
+      "key": "dban",
+      "class": "dban"
+    },
+    {
+      "key": "UBCD",
+      "class": "ubcd"
+    },
+    {
+      "key": "ubcd",
+      "class": "ubcd"
+    },
+    {
+      "key": "PartedMagic",
+      "class": "partedmagic"
+    },
+    {
+      "key": "Parted Magic",
+      "class": "partedmagic"
+    },
+    {
+      "key": "partedmagic",
+      "class": "partedmagic"
+    },
+    {
+      "key": "pmagic",
+      "class": "partedmagic"
+    },
+    {
+      "key": "netboot",
+      "class": "netbootxyz"
+    },
+    {
+      "key": "Netboot",
+      "class": "netbootxyz"
+    },
+    {
+      "key": "Medicat",
+      "class": "medicat"
+    },
+    {
+      "key": "medicat",
+      "class": "medicat"
+    },
+    {
+      "key": "MediCat",
+      "class": "medicat"
+    },
+    {
+      "key": "AOMEI",
+      "class": "aomei"
+    },
+    {
+      "key": "Aomei",
+      "class": "aomei"
+    },
+    {
+      "key": "aomei",
+      "class": "aomei"
+    },
+    {
+      "key": "Acronis",
+      "class": "acronis"
+    },
+    {
+      "key": "acronis",
+      "class": "acronis"
+    },
+    {
+      "key": "Macrium",
+      "class": "macrium"
+    },
+    {
+      "key": "macrium",
+      "class": "macrium"
+    },
+    {
+      "key": "Kon-Boot",
+      "class": "konboot"
+    },
+    {
+      "key": "KonBoot",
+      "class": "konboot"
+    },
+    {
+      "key": "konboot",
+      "class": "konboot"
+    },
+    {
+      "key": "Kon_Boot",
+      "class": "konboot"
+    },
+    {
+      "key": "Ophcrack",
+      "class": "ophcrack"
+    },
+    {
+      "key": "ophcrack",
+      "class": "ophcrack"
+    },
+    {
+      "key": "BootRepair",
+      "class": "bootrepair"
+    },
+    {
+      "key": "bootrepair",
+      "class": "bootrepair"
+    },
+    {
+      "key": "Boot-Repair-Disk",
+      "class": "bootrepair"
+    },
+    {
+      "key": "boot-repair-disk",
+      "class": "bootrepair"
+    },
+    {
+      "key": "Boot Repair Disk",
+      "class": "bootrepair"
+    },
+    {
+      "key": "boot repair disk",
+      "class": "bootrepair"
+    },
+    {
+      "key": "Boot_Repair_Disk",
+      "class": "bootrepair"
+    },
+    {
+      "key": "boot_repair_disk",
+      "class": "bootrepair"
+    },
+    {
+      "key": "Lazesoft",
+      "class": "lazesoft"
+    },
+    {
+      "key": "lazesoft",
+      "class": "lazesoft"
+    },
+    {
+      "key": "Paragon",
+      "class": "paragon"
+    },
+    {
+      "key": "paragon",
+      "class": "paragon"
+    },
+    {
+      "key": "Trinity",
+      "class": "trk"
+    },
+    {
+      "key": "trinity",
+      "class": "trk"
+    },
+    {
+      "key": "TRK",
+      "class": "trk"
+    },
+    {
+      "key": "ntpasswd",
+      "class": "ntpasswd"
+    },
+    {
+      "key": "NT-Password",
+      "class": "ntpasswd"
+    },
+    {
+      "key": "nt-password",
+      "class": "ntpasswd"
+    },
+    {
+      "key": "NT Password",
+      "class": "ntpasswd"
+    },
+    {
+      "key": "nt password",
+      "class": "ntpasswd"
+    },
+    {
+      "key": "NT_Password",
+      "class": "ntpasswd"
+    },
+    {
+      "key": "nt_password",
+      "class": "ntpasswd"
+    },
+    {
+      "key": "Offline-NT",
+      "class": "ntpasswd"
+    },
+    {
+      "key": "offline-nt",
+      "class": "ntpasswd"
+    },
+    {
+      "key": "Offline NT",
+      "class": "ntpasswd"
+    },
+    {
+      "key": "offline nt",
+      "class": "ntpasswd"
+    },
+    {
+      "key": "Offline_NT",
+      "class": "ntpasswd"
+    },
+    {
+      "key": "offline_nt",
+      "class": "ntpasswd"
+    },
+    {
+      "key": "Veeam",
+      "class": "veeam"
+    },
+    {
+      "key": "Bitdefender",
+      "class": "bitdefender"
+    },
+    {
+      "key": "bitdefender",
+      "class": "bitdefender"
+    },
+    {
+      "key": "BitDefender",
+      "class": "bitdefender"
+    },
+    {
+      "key": "Kaspersky",
+      "class": "kaspersky"
+    },
+    {
+      "key": "kaspersky",
+      "class": "kaspersky"
+    },
+    {
+      "key": "ESET",
+      "class": "eset"
+    },
+    {
+      "key": "Dr.Web",
+      "class": "drweb"
+    },
+    {
+      "key": "dr.web",
+      "class": "drweb"
+    },
+    {
+      "key": "DrWeb",
+      "class": "drweb"
+    },
+    {
+      "key": "LiveDisk",
+      "class": "drweb"
+    },
+    {
+      "key": "livedisk",
+      "class": "drweb"
+    },
+    {
+      "key": "SpinRite",
+      "class": "spinrite"
+    },
+    {
+      "key": "spinrite",
+      "class": "spinrite"
+    },
+    {
+      "key": "Spinrite",
+      "class": "spinrite"
+    },
+    {
+      "key": "iPXE",
+      "class": "ipxe"
+    },
+    {
+      "key": "ipxe",
+      "class": "ipxe"
+    },
+    {
+      "key": "rEFInd",
+      "class": "refind"
+    },
+    {
+      "key": "refind",
+      "class": "refind"
+    },
+    {
+      "key": "Victoria",
+      "class": "victoria"
+    },
+    {
+      "key": "victoria",
+      "class": "victoria"
+    },
+    {
+      "key": "HDAT2",
+      "class": "hdat2"
+    },
+    {
+      "key": "MHDD",
+      "class": "mhdd"
+    },
+    {
+      "key": "Gandalf",
+      "class": "gandalf"
+    },
+    {
+      "key": "gandalf",
+      "class": "gandalf"
+    },
+    {
+      "key": "EaseUS",
+      "class": "easeus"
+    },
+    {
+      "key": "easeus",
+      "class": "easeus"
+    },
+    {
+      "key": "Easeus",
+      "class": "easeus"
+    },
+    {
+      "key": "RescueDisk",
+      "class": "rescuedisk"
+    },
+    {
+      "key": "rescuedisk",
+      "class": "rescuedisk"
+    },
+    {
+      "key": "Rescue-Disk",
+      "class": "rescuedisk"
+    },
+    {
+      "key": "rescue-disk",
+      "class": "rescuedisk"
+    },
+    {
+      "key": "Rescue Disk",
+      "class": "rescuedisk"
+    },
+    {
+      "key": "rescue disk",
+      "class": "rescuedisk"
+    },
+    {
+      "key": "Rescue_Disk",
+      "class": "rescuedisk"
+    },
+    {
+      "key": "rescue_disk",
+      "class": "rescuedisk"
+    },
+    {
+      "key": "Rufus",
+      "class": "usbtool"
+    },
+    {
+      "key": "Etcher",
+      "class": "usbtool"
+    },
+    {
+      "key": "etcher",
+      "class": "usbtool"
+    },
+    {
+      "key": "Clover",
+      "class": "clover"
+    },
+    {
+      "key": "clover",
+      "class": "clover"
+    },
+    {
+      "key": "Syslinux",
+      "class": "syslinux"
+    },
+    {
+      "key": "syslinux",
+      "class": "syslinux"
+    },
+    {
+      "key": "Systemback",
+      "class": "systemback"
+    },
+    {
+      "key": "systemback",
+      "class": "systemback"
+    },
+    {
+      "key": "Toolbox-ISO",
+      "class": "aptoide"
+    },
+    {
+      "key": "toolbox-iso",
+      "class": "aptoide"
+    },
+    {
+      "key": "Toolbox ISO",
+      "class": "aptoide"
+    },
+    {
+      "key": "toolbox iso",
+      "class": "aptoide"
+    },
+    {
+      "key": "Toolbox_ISO",
+      "class": "aptoide"
+    },
+    {
+      "key": "toolbox_iso",
+      "class": "aptoide"
+    },
+    {
+      "key": "FOGProject",
+      "class": "fog"
+    },
+    {
+      "key": "fogproject",
+      "class": "fog"
+    },
+    {
+      "key": "Ventoy",
+      "class": "ventoy"
+    },
+    {
+      "key": "ventoy",
+      "class": "ventoy"
+    },
+    {
+      "key": "VENTOY",
+      "class": "ventoy"
+    },
+    {
+      "key": "ReviOS",
+      "class": "revios"
+    },
+    {
+      "key": "Revi OS",
+      "class": "revios"
+    },
+    {
+      "key": "Revi_OS",
+      "class": "revios"
+    },
+    {
+      "key": "Revi-OS",
+      "class": "revios"
+    },
+    {
+      "key": "REVIOS",
+      "class": "revios"
+    },
+    {
+      "key": "revios",
+      "class": "revios"
+    },
+    {
+      "key": "Revision OS",
+      "class": "revios"
+    },
+    {
+      "key": "RevisionOS",
+      "class": "revios"
+    },
+    {
+      "key": "Tiny11",
+      "class": "tiny11"
+    },
+    {
+      "key": "tiny11",
+      "class": "tiny11"
+    },
+    {
+      "key": "Tiny 11",
+      "class": "tiny11"
+    },
+    {
+      "key": "Tiny-11",
+      "class": "tiny11"
+    },
+    {
+      "key": "Tiny_11",
+      "class": "tiny11"
+    },
+    {
+      "key": "Tiny10",
+      "class": "tiny10"
+    },
+    {
+      "key": "tiny10",
+      "class": "tiny10"
+    },
+    {
+      "key": "Tiny 10",
+      "class": "tiny10"
+    },
+    {
+      "key": "Tiny-10",
+      "class": "tiny10"
+    },
+    {
+      "key": "Tiny_10",
+      "class": "tiny10"
+    },
+    {
+      "key": "AtlasOS",
+      "class": "atlasos"
+    },
+    {
+      "key": "Atlas OS",
+      "class": "atlasos"
+    },
+    {
+      "key": "Atlas_OS",
+      "class": "atlasos"
+    },
+    {
+      "key": "atlasos",
+      "class": "atlasos"
+    },
+    {
+      "key": "Atlas-OS",
+      "class": "atlasos"
+    },
+    {
+      "key": "Ghost Spectre",
+      "class": "ghostspectre"
+    },
+    {
+      "key": "GhostSpectre",
+      "class": "ghostspectre"
+    },
+    {
+      "key": "Ghost_Spectre",
+      "class": "ghostspectre"
+    },
+    {
+      "key": "Ghost-Spectre",
+      "class": "ghostspectre"
+    },
+    {
+      "key": "Spectre",
+      "class": "ghostspectre"
+    },
+    {
+      "key": "X-Lite",
+      "class": "xlite"
+    },
+    {
+      "key": "XLite",
+      "class": "xlite"
+    },
+    {
+      "key": "X_Lite",
+      "class": "xlite"
+    },
+    {
+      "key": "Windows Server",
+      "class": "windows-server"
+    },
+    {
+      "key": "WindowsServer",
+      "class": "windows-server"
+    },
+    {
+      "key": "Windows_Server",
+      "class": "windows-server"
+    },
+    {
+      "key": "Windows-Server",
+      "class": "windows-server"
+    },
+    {
+      "key": "Server2016",
+      "class": "windows-server"
+    },
+    {
+      "key": "Server2019",
+      "class": "windows-server"
+    },
+    {
+      "key": "Server2022",
+      "class": "windows-server"
+    },
+    {
+      "key": "Server2025",
+      "class": "windows-server"
+    },
+    {
+      "key": "Server 2019",
+      "class": "windows-server"
+    },
+    {
+      "key": "Server 2022",
+      "class": "windows-server"
+    },
+    {
+      "key": "Server 2025",
+      "class": "windows-server"
+    },
+    {
+      "key": "SERVER_2",
+      "class": "windows-server"
+    },
+    {
+      "key": "Server_2",
+      "class": "windows-server"
+    },
+    {
+      "key": "Windows XP",
+      "class": "windows-xp"
+    },
+    {
+      "key": "WindowsXP",
+      "class": "windows-xp"
+    },
+    {
+      "key": "Windows_XP",
+      "class": "windows-xp"
+    },
+    {
+      "key": "Windows-XP",
+      "class": "windows-xp"
+    },
+    {
+      "key": "WinXP",
+      "class": "windows-xp"
+    },
+    {
+      "key": "winxp",
+      "class": "windows-xp"
+    },
+    {
+      "key": "en_windows_xp",
+      "class": "windows-xp"
+    },
+    {
+      "key": "Windows Vista",
+      "class": "windows-vista"
+    },
+    {
+      "key": "WindowsVista",
+      "class": "windows-vista"
+    },
+    {
+      "key": "Windows_Vista",
+      "class": "windows-vista"
+    },
+    {
+      "key": "Vista",
+      "class": "windows-vista"
+    },
+    {
+      "key": "vista",
+      "class": "windows-vista"
+    },
+    {
+      "key": "Windows 2000",
+      "class": "windows-2000"
+    },
+    {
+      "key": "Windows2000",
+      "class": "windows-2000"
+    },
+    {
+      "key": "Windows_2000",
+      "class": "windows-2000"
+    },
+    {
+      "key": "Win2000",
+      "class": "windows-2000"
+    },
+    {
+      "key": "Win2k",
+      "class": "windows-2000"
+    },
+    {
+      "key": "win2k",
+      "class": "windows-2000"
+    },
+    {
+      "key": "Windows 98",
+      "class": "windows-98"
+    },
+    {
+      "key": "Windows98",
+      "class": "windows-98"
+    },
+    {
+      "key": "Windows_98",
+      "class": "windows-98"
+    },
+    {
+      "key": "Win98",
+      "class": "windows-98"
+    },
+    {
+      "key": "win98",
+      "class": "windows-98"
+    },
+    {
+      "key": "WinPE",
+      "class": "winpe"
+    },
+    {
+      "key": "winpe",
+      "class": "winpe"
+    },
+    {
+      "key": "Win_PE",
+      "class": "winpe"
+    },
+    {
+      "key": "Win10PE",
+      "class": "winpe"
+    },
+    {
+      "key": "Win11PE",
+      "class": "winpe"
+    },
+    {
+      "key": "WinPE10",
+      "class": "winpe"
+    },
+    {
+      "key": "Strelec",
+      "class": "winpe"
+    },
+    {
+      "key": "Sergei",
+      "class": "winpe"
+    },
+    {
+      "key": "SergeiStrelec",
+      "class": "winpe"
+    },
+    {
+      "key": "IoT-Enterprise",
+      "class": "windows-10-iot"
+    },
+    {
+      "key": "iot-enterprise",
+      "class": "windows-10-iot"
+    },
+    {
+      "key": "IoT Enterprise",
+      "class": "windows-10-iot"
+    },
+    {
+      "key": "iot enterprise",
+      "class": "windows-10-iot"
+    },
+    {
+      "key": "IoT_Enterprise",
+      "class": "windows-10-iot"
+    },
+    {
+      "key": "iot_enterprise",
+      "class": "windows-10-iot"
+    },
+    {
+      "key": "Windows-IoT",
+      "class": "windows-10-iot"
+    },
+    {
+      "key": "windows-iot",
+      "class": "windows-10-iot"
+    },
+    {
+      "key": "Windows IoT",
+      "class": "windows-10-iot"
+    },
+    {
+      "key": "windows iot",
+      "class": "windows-10-iot"
+    },
+    {
+      "key": "Windows_IoT",
+      "class": "windows-10-iot"
+    },
+    {
+      "key": "windows_iot",
+      "class": "windows-10-iot"
+    },
+    {
+      "key": "Win10IoT",
+      "class": "windows-10-iot"
+    },
+    {
+      "key": "win10iot",
+      "class": "windows-10-iot"
+    },
+    {
+      "key": "Windows 11",
+      "class": "windows11"
+    },
+    {
+      "key": "Windows11",
+      "class": "windows11"
+    },
+    {
+      "key": "Windows_11",
+      "class": "windows11"
+    },
+    {
+      "key": "Windows-11",
+      "class": "windows11"
+    },
+    {
+      "key": "windows11",
+      "class": "windows11"
+    },
+    {
+      "key": "Win11",
+      "class": "windows11"
+    },
+    {
+      "key": "win11",
+      "class": "windows11"
+    },
+    {
+      "key": "windows_11",
+      "class": "windows11"
+    },
+    {
+      "key": "windows-11",
+      "class": "windows11"
+    },
+    {
+      "key": "Windows 10",
+      "class": "windows10"
+    },
+    {
+      "key": "Windows10",
+      "class": "windows10"
+    },
+    {
+      "key": "Windows_10",
+      "class": "windows10"
+    },
+    {
+      "key": "Windows-10",
+      "class": "windows10"
+    },
+    {
+      "key": "windows10",
+      "class": "windows10"
+    },
+    {
+      "key": "Win10",
+      "class": "windows10"
+    },
+    {
+      "key": "win10",
+      "class": "windows10"
+    },
+    {
+      "key": "windows_10",
+      "class": "windows10"
+    },
+    {
+      "key": "windows-10",
+      "class": "windows10"
+    },
+    {
+      "key": "Windows 8",
+      "class": "windows8"
+    },
+    {
+      "key": "Windows8",
+      "class": "windows8"
+    },
+    {
+      "key": "Windows_8",
+      "class": "windows8"
+    },
+    {
+      "key": "Windows-8",
+      "class": "windows8"
+    },
+    {
+      "key": "windows8",
+      "class": "windows8"
+    },
+    {
+      "key": "Win8",
+      "class": "windows8"
+    },
+    {
+      "key": "win8",
+      "class": "windows8"
+    },
+    {
+      "key": "windows_8",
+      "class": "windows8"
+    },
+    {
+      "key": "windows-8",
+      "class": "windows8"
+    },
+    {
+      "key": "Windows 7",
+      "class": "windows7"
+    },
+    {
+      "key": "Windows7",
+      "class": "windows7"
+    },
+    {
+      "key": "Windows_7",
+      "class": "windows7"
+    },
+    {
+      "key": "Windows-7",
+      "class": "windows7"
+    },
+    {
+      "key": "windows7",
+      "class": "windows7"
+    },
+    {
+      "key": "Win7",
+      "class": "windows7"
+    },
+    {
+      "key": "win7",
+      "class": "windows7"
+    },
+    {
+      "key": "windows_7",
+      "class": "windows7"
+    },
+    {
+      "key": "windows-7",
+      "class": "windows7"
+    },
+    {
+      "key": "Windows",
+      "class": "windows"
+    },
+    {
+      "key": "windows",
+      "class": "windows"
+    },
+    {
+      "key": "WINDOWS",
+      "class": "windows"
+    },
+    {
+      "key": "Server_EVAL",
+      "class": "windows"
+    },
+    {
+      "key": "SERVER_EVAL",
+      "class": "windows"
+    },
+    {
+      "key": "Ultramarine Gnome",
+      "class": "ultramarine-gnome"
+    },
+    {
+      "key": "Ultramarine GNOME",
+      "class": "ultramarine-gnome"
+    },
+    {
+      "key": "ultramarine-gnome",
+      "class": "ultramarine-gnome"
+    },
+    {
+      "key": "Ultramarine-Gnome",
+      "class": "ultramarine-gnome"
+    },
+    {
+      "key": "Ultramarine_Gnome",
+      "class": "ultramarine-gnome"
+    },
+    {
+      "key": "Ultramarine-GNOME",
+      "class": "ultramarine-gnome"
+    },
+    {
+      "key": "Ultramarine KDE",
+      "class": "ultramarine-kde"
+    },
+    {
+      "key": "ultramarine-kde",
+      "class": "ultramarine-kde"
+    },
+    {
+      "key": "ultramarine-plasma",
+      "class": "ultramarine-kde"
+    },
+    {
+      "key": "Ultramarine-KDE",
+      "class": "ultramarine-kde"
+    },
+    {
+      "key": "Ultramarine_KDE",
+      "class": "ultramarine-kde"
+    },
+    {
+      "key": "Ultramarine-Plasma",
+      "class": "ultramarine-kde"
+    },
+    {
+      "key": "Ultramarine Plasma",
+      "class": "ultramarine-kde"
+    },
+    {
+      "key": "Ultramarine",
+      "class": "ultramarine"
+    },
+    {
+      "key": "ultramarine",
+      "class": "ultramarine"
+    },
+    {
+      "key": "Nobara",
+      "class": "nobara"
+    },
+    {
+      "key": "nobara",
+      "class": "nobara"
+    },
+    {
+      "key": "Bazzite-DX",
+      "class": "bazzite-dx"
+    },
+    {
+      "key": "bazzite-dx",
+      "class": "bazzite-dx"
+    },
+    {
+      "key": "Bazzite DX",
+      "class": "bazzite-dx"
+    },
+    {
+      "key": "bazzite dx",
+      "class": "bazzite-dx"
+    },
+    {
+      "key": "Bazzite_DX",
+      "class": "bazzite-dx"
+    },
+    {
+      "key": "bazzite_dx",
+      "class": "bazzite-dx"
+    },
+    {
+      "key": "Bazzite",
+      "class": "bazzite"
+    },
+    {
+      "key": "bazzite",
+      "class": "bazzite"
+    },
+    {
+      "key": "Silverblue",
+      "class": "silverblue"
+    },
+    {
+      "key": "silverblue",
+      "class": "silverblue"
+    },
+    {
+      "key": "Kinoite",
+      "class": "kinoite"
+    },
+    {
+      "key": "kinoite",
+      "class": "kinoite"
+    },
+    {
+      "key": "Sericea",
+      "class": "sericea"
+    },
+    {
+      "key": "sericea",
+      "class": "sericea"
+    },
+    {
+      "key": "Sway-Atomic",
+      "class": "sericea"
+    },
+    {
+      "key": "sway-atomic",
+      "class": "sericea"
+    },
+    {
+      "key": "Sway Atomic",
+      "class": "sericea"
+    },
+    {
+      "key": "sway atomic",
+      "class": "sericea"
+    },
+    {
+      "key": "Sway_Atomic",
+      "class": "sericea"
+    },
+    {
+      "key": "sway_atomic",
+      "class": "sericea"
+    },
+    {
+      "key": "Onyx",
+      "class": "onyx"
+    },
+    {
+      "key": "Budgie-Atomic",
+      "class": "onyx"
+    },
+    {
+      "key": "budgie-atomic",
+      "class": "onyx"
+    },
+    {
+      "key": "Budgie Atomic",
+      "class": "onyx"
+    },
+    {
+      "key": "budgie atomic",
+      "class": "onyx"
+    },
+    {
+      "key": "Budgie_Atomic",
+      "class": "onyx"
+    },
+    {
+      "key": "budgie_atomic",
+      "class": "onyx"
+    },
+    {
+      "key": "Bluefin",
+      "class": "bluefin"
+    },
+    {
+      "key": "bluefin",
+      "class": "bluefin"
+    },
+    {
+      "key": "Aurora",
+      "class": "aurora"
+    },
+    {
+      "key": "aurora",
+      "class": "aurora"
+    },
+    {
+      "key": "Universal-Blue",
+      "class": "universal-blue"
+    },
+    {
+      "key": "universal-blue",
+      "class": "universal-blue"
+    },
+    {
+      "key": "Universal Blue",
+      "class": "universal-blue"
+    },
+    {
+      "key": "universal blue",
+      "class": "universal-blue"
+    },
+    {
+      "key": "Universal_Blue",
+      "class": "universal-blue"
+    },
+    {
+      "key": "universal_blue",
+      "class": "universal-blue"
+    },
+    {
+      "key": "ublue",
+      "class": "universal-blue"
+    },
+    {
+      "key": "uBlue",
+      "class": "universal-blue"
+    },
+    {
+      "key": "Fedora-CoreOS",
+      "class": "fedora-coreos"
+    },
+    {
+      "key": "fedora-coreos",
+      "class": "fedora-coreos"
+    },
+    {
+      "key": "Fedora CoreOS",
+      "class": "fedora-coreos"
+    },
+    {
+      "key": "fedora coreos",
+      "class": "fedora-coreos"
+    },
+    {
+      "key": "Fedora_CoreOS",
+      "class": "fedora-coreos"
+    },
+    {
+      "key": "fedora_coreos",
+      "class": "fedora-coreos"
+    },
+    {
+      "key": "Fedora-IoT",
+      "class": "fedora-iot"
+    },
+    {
+      "key": "fedora-iot",
+      "class": "fedora-iot"
+    },
+    {
+      "key": "Fedora IoT",
+      "class": "fedora-iot"
+    },
+    {
+      "key": "fedora iot",
+      "class": "fedora-iot"
+    },
+    {
+      "key": "Fedora_IoT",
+      "class": "fedora-iot"
+    },
+    {
+      "key": "fedora_iot",
+      "class": "fedora-iot"
+    },
+    {
+      "key": "Asahi",
+      "class": "fedora-asahi"
+    },
+    {
+      "key": "Fedora-Server",
+      "class": "fedora-server"
+    },
+    {
+      "key": "fedora-server",
+      "class": "fedora-server"
+    },
+    {
+      "key": "Fedora Server",
+      "class": "fedora-server"
+    },
+    {
+      "key": "fedora server",
+      "class": "fedora-server"
+    },
+    {
+      "key": "Fedora_Server",
+      "class": "fedora-server"
+    },
+    {
+      "key": "fedora_server",
+      "class": "fedora-server"
+    },
+    {
+      "key": "secureblue",
+      "class": "fedora-silverblue-secure"
+    },
+    {
+      "key": "Secureblue",
+      "class": "fedora-silverblue-secure"
+    },
+    {
+      "key": "wayblue",
+      "class": "wayblue"
+    },
+    {
+      "key": "cosmic-atomic",
+      "class": "cosmic-atomic"
+    },
+    {
+      "key": "cosmic atomic",
+      "class": "cosmic-atomic"
+    },
+    {
+      "key": "cosmic_atomic",
+      "class": "cosmic-atomic"
+    },
+    {
+      "key": "Cosmic-Atomic",
+      "class": "cosmic-atomic"
+    },
+    {
+      "key": "Cosmic Atomic",
+      "class": "cosmic-atomic"
+    },
+    {
+      "key": "Cosmic_Atomic",
+      "class": "cosmic-atomic"
+    },
+    {
+      "key": "RakuOS",
+      "class": "rakuos"
+    },
+    {
+      "key": "rakuos",
+      "class": "rakuos"
+    },
+    {
+      "key": "Rakuos",
+      "class": "rakuos"
+    },
+    {
+      "key": "Anatase",
+      "class": "anatase"
+    },
+    {
+      "key": "anatase",
+      "class": "anatase"
+    },
+    {
+      "key": "bootc",
+      "class": "bootc"
+    },
+    {
+      "key": "Bootc",
+      "class": "bootc"
+    },
+    {
+      "key": "Fedora",
+      "class": "fedora"
+    },
+    {
+      "key": "fedora",
+      "class": "fedora"
+    },
+    {
+      "key": "FEDORA",
+      "class": "fedora"
+    },
+    {
+      "key": "Ubuntu-Touch",
+      "class": "ubuntu-touch"
+    },
+    {
+      "key": "ubuntu-touch",
+      "class": "ubuntu-touch"
+    },
+    {
+      "key": "Ubuntu Touch",
+      "class": "ubuntu-touch"
+    },
+    {
+      "key": "ubuntu touch",
+      "class": "ubuntu-touch"
+    },
+    {
+      "key": "Ubuntu_Touch",
+      "class": "ubuntu-touch"
+    },
+    {
+      "key": "ubuntu_touch",
+      "class": "ubuntu-touch"
+    },
+    {
+      "key": "UBports",
+      "class": "ubuntu-touch"
+    },
+    {
+      "key": "ubports",
+      "class": "ubuntu-touch"
+    },
+    {
+      "key": "Ubuntu-Sway",
+      "class": "ubuntu-sway"
+    },
+    {
+      "key": "ubuntu-sway",
+      "class": "ubuntu-sway"
+    },
+    {
+      "key": "Ubuntu Sway",
+      "class": "ubuntu-sway"
+    },
+    {
+      "key": "ubuntu sway",
+      "class": "ubuntu-sway"
+    },
+    {
+      "key": "Ubuntu_Sway",
+      "class": "ubuntu-sway"
+    },
+    {
+      "key": "ubuntu_sway",
+      "class": "ubuntu-sway"
+    },
+    {
+      "key": "UbuntuSway",
+      "class": "ubuntu-sway"
+    },
+    {
+      "key": "ubuntusway",
+      "class": "ubuntu-sway"
+    },
+    {
+      "key": "Ubuntu-Lomiri",
+      "class": "ubuntu-lomiri"
+    },
+    {
+      "key": "ubuntu-lomiri",
+      "class": "ubuntu-lomiri"
+    },
+    {
+      "key": "Ubuntu Lomiri",
+      "class": "ubuntu-lomiri"
+    },
+    {
+      "key": "ubuntu lomiri",
+      "class": "ubuntu-lomiri"
+    },
+    {
+      "key": "Ubuntu_Lomiri",
+      "class": "ubuntu-lomiri"
+    },
+    {
+      "key": "ubuntu_lomiri",
+      "class": "ubuntu-lomiri"
+    },
+    {
+      "key": "Lomiri",
+      "class": "ubuntu-lomiri"
+    },
+    {
+      "key": "lomiri",
+      "class": "ubuntu-lomiri"
+    },
+    {
+      "key": "Ubuntu-Core",
+      "class": "ubuntu-core"
+    },
+    {
+      "key": "ubuntu-core",
+      "class": "ubuntu-core"
+    },
+    {
+      "key": "Ubuntu Core",
+      "class": "ubuntu-core"
+    },
+    {
+      "key": "ubuntu core",
+      "class": "ubuntu-core"
+    },
+    {
+      "key": "Ubuntu_Core",
+      "class": "ubuntu-core"
+    },
+    {
+      "key": "ubuntu_core",
+      "class": "ubuntu-core"
+    },
+    {
+      "key": "Ubuntu-DDE",
+      "class": "ubuntu-dde"
+    },
+    {
+      "key": "ubuntu-dde",
+      "class": "ubuntu-dde"
+    },
+    {
+      "key": "Ubuntu DDE",
+      "class": "ubuntu-dde"
+    },
+    {
+      "key": "ubuntu dde",
+      "class": "ubuntu-dde"
+    },
+    {
+      "key": "Ubuntu_DDE",
+      "class": "ubuntu-dde"
+    },
+    {
+      "key": "ubuntu_dde",
+      "class": "ubuntu-dde"
+    },
+    {
+      "key": "UbuntuDDE",
+      "class": "ubuntu-dde"
+    },
+    {
+      "key": "ubuntudde",
+      "class": "ubuntu-dde"
+    },
+    {
+      "key": "Ubuntu-Server",
+      "class": "ubuntu-server"
+    },
+    {
+      "key": "ubuntu-server",
+      "class": "ubuntu-server"
+    },
+    {
+      "key": "Ubuntu Server",
+      "class": "ubuntu-server"
+    },
+    {
+      "key": "ubuntu server",
+      "class": "ubuntu-server"
+    },
+    {
+      "key": "Ubuntu_Server",
+      "class": "ubuntu-server"
+    },
+    {
+      "key": "ubuntu_server",
+      "class": "ubuntu-server"
+    },
+    {
+      "key": "ubuntu-live-server",
+      "class": "ubuntu-server"
+    },
+    {
+      "key": "ubuntu live server",
+      "class": "ubuntu-server"
+    },
+    {
+      "key": "ubuntu_live_server",
+      "class": "ubuntu-server"
+    },
+    {
+      "key": "Ubuntu-Pro",
+      "class": "ubuntu-pro"
+    },
+    {
+      "key": "ubuntu-pro",
+      "class": "ubuntu-pro"
+    },
+    {
+      "key": "Ubuntu Pro",
+      "class": "ubuntu-pro"
+    },
+    {
+      "key": "ubuntu pro",
+      "class": "ubuntu-pro"
+    },
+    {
+      "key": "Ubuntu_Pro",
+      "class": "ubuntu-pro"
+    },
+    {
+      "key": "ubuntu_pro",
+      "class": "ubuntu-pro"
+    },
+    {
+      "key": "ubuntu-budgie",
+      "class": "ubuntu-budgie"
+    },
+    {
+      "key": "Ubuntu-Budgie",
+      "class": "ubuntu-budgie"
+    },
+    {
+      "key": "Ubuntu Budgie",
+      "class": "ubuntu-budgie"
+    },
+    {
+      "key": "UbuntuBudgie",
+      "class": "ubuntu-budgie"
+    },
+    {
+      "key": "ubuntubudgie",
+      "class": "ubuntu-budgie"
+    },
+    {
+      "key": "ubuntustudio",
+      "class": "ubuntu-studio"
+    },
+    {
+      "key": "ubuntu-studio",
+      "class": "ubuntu-studio"
+    },
+    {
+      "key": "Ubuntu Studio",
+      "class": "ubuntu-studio"
+    },
+    {
+      "key": "Ubuntu-Studio",
+      "class": "ubuntu-studio"
+    },
+    {
+      "key": "UbuntuStudio",
+      "class": "ubuntu-studio"
+    },
+    {
+      "key": "ubuntukylin",
+      "class": "ubuntu-kylin"
+    },
+    {
+      "key": "ubuntu-kylin",
+      "class": "ubuntu-kylin"
+    },
+    {
+      "key": "Ubuntu Kylin",
+      "class": "ubuntu-kylin"
+    },
+    {
+      "key": "Ubuntu-Kylin",
+      "class": "ubuntu-kylin"
+    },
+    {
+      "key": "UbuntuKylin",
+      "class": "ubuntu-kylin"
+    },
+    {
+      "key": "Edubuntu",
+      "class": "edubuntu"
+    },
+    {
+      "key": "edubuntu",
+      "class": "edubuntu"
+    },
+    {
+      "key": "ubuntu-mate",
+      "class": "ubuntu-mate"
+    },
+    {
+      "key": "Ubuntu-MATE",
+      "class": "ubuntu-mate"
+    },
+    {
+      "key": "Ubuntu MATE",
+      "class": "ubuntu-mate"
+    },
+    {
+      "key": "Ubuntu_MATE",
+      "class": "ubuntu-mate"
+    },
+    {
+      "key": "ubuntu_mate",
+      "class": "ubuntu-mate"
+    },
+    {
+      "key": "ubuntu-unity",
+      "class": "ubuntu-unity"
+    },
+    {
+      "key": "ubuntuunity",
+      "class": "ubuntu-unity"
+    },
+    {
+      "key": "Ubuntu-Unity",
+      "class": "ubuntu-unity"
+    },
+    {
+      "key": "Ubuntu Unity",
+      "class": "ubuntu-unity"
+    },
+    {
+      "key": "Ubuntu_Unity",
+      "class": "ubuntu-unity"
+    },
+    {
+      "key": "ubuntucinnamon",
+      "class": "ubuntu-cinnamon"
+    },
+    {
+      "key": "ubuntu-cinnamon",
+      "class": "ubuntu-cinnamon"
+    },
+    {
+      "key": "Ubuntu-Cinnamon",
+      "class": "ubuntu-cinnamon"
+    },
+    {
+      "key": "Ubuntu Cinnamon",
+      "class": "ubuntu-cinnamon"
+    },
+    {
+      "key": "Ubuntu_Cinnamon",
+      "class": "ubuntu-cinnamon"
+    },
+    {
+      "key": "Kubuntu",
+      "class": "kubuntu"
+    },
+    {
+      "key": "kubuntu",
+      "class": "kubuntu"
+    },
+    {
+      "key": "Xubuntu",
+      "class": "xubuntu"
+    },
+    {
+      "key": "xubuntu",
+      "class": "xubuntu"
+    },
+    {
+      "key": "Lubuntu",
+      "class": "lubuntu"
+    },
+    {
+      "key": "lubuntu",
+      "class": "lubuntu"
+    },
+    {
+      "key": "Rhino",
+      "class": "rhino-linux"
+    },
+    {
+      "key": "rhino",
+      "class": "rhino-linux"
+    },
+    {
+      "key": "AnduinOS",
+      "class": "anduinos"
+    },
+    {
+      "key": "anduinos",
+      "class": "anduinos"
+    },
+    {
+      "key": "Anduin",
+      "class": "anduinos"
+    },
+    {
+      "key": "anduin",
+      "class": "anduinos"
+    },
+    {
+      "key": "Tuxedo",
+      "class": "tuxedo"
+    },
+    {
+      "key": "TUXEDO",
+      "class": "tuxedo"
+    },
+    {
+      "key": "tuxedo",
+      "class": "tuxedo"
+    },
+    {
+      "key": "Pop!",
+      "class": "popos"
+    },
+    {
+      "key": "Pop_OS",
+      "class": "popos"
+    },
+    {
+      "key": "Pop-OS",
+      "class": "popos"
+    },
+    {
+      "key": "PopOS",
+      "class": "popos"
+    },
+    {
+      "key": "pop-os",
+      "class": "popos"
+    },
+    {
+      "key": "pop_os",
+      "class": "popos"
+    },
+    {
+      "key": "popos",
+      "class": "popos"
+    },
+    {
+      "key": "Pop OS",
+      "class": "popos"
+    },
+    {
+      "key": "Neon",
+      "class": "kde-neon"
+    },
+    {
+      "key": "neon",
+      "class": "kde-neon"
+    },
+    {
+      "key": "NEON",
+      "class": "kde-neon"
+    },
+    {
+      "key": "Zorin",
+      "class": "zorin"
+    },
+    {
+      "key": "zorin",
+      "class": "zorin"
+    },
+    {
+      "key": "ZORIN",
+      "class": "zorin"
+    },
+    {
+      "key": "elementary",
+      "class": "elementary"
+    },
+    {
+      "key": "Elementary",
+      "class": "elementary"
+    },
+    {
+      "key": "LMDE",
+      "class": "lmde"
+    },
+    {
+      "key": "lmde",
+      "class": "lmde"
+    },
+    {
+      "key": "linuxmint",
+      "class": "mint"
+    },
+    {
+      "key": "LinuxMint",
+      "class": "mint"
+    },
+    {
+      "key": "Linux Mint",
+      "class": "mint"
+    },
+    {
+      "key": "Linux_Mint",
+      "class": "mint"
+    },
+    {
+      "key": "Mint",
+      "class": "mint"
+    },
+    {
+      "key": "Ubuntu",
+      "class": "ubuntu"
+    },
+    {
+      "key": "ubuntu",
+      "class": "ubuntu"
+    },
+    {
+      "key": "UBUNTU",
+      "class": "ubuntu"
+    },
+    {
+      "key": "MX-",
+      "class": "mx-linux"
+    },
+    {
+      "key": "MX_",
+      "class": "mx-linux"
+    },
+    {
+      "key": "MX Linux",
+      "class": "mx-linux"
+    },
+    {
+      "key": "mxlinux",
+      "class": "mx-linux"
+    },
+    {
+      "key": "mx-linux",
+      "class": "mx-linux"
+    },
+    {
+      "key": "SpiralLinux",
+      "class": "spirallinux"
+    },
+    {
+      "key": "Spiral",
+      "class": "spirallinux"
+    },
+    {
+      "key": "spiral",
+      "class": "spirallinux"
+    },
+    {
+      "key": "deepin",
+      "class": "deepin"
+    },
+    {
+      "key": "Deepin",
+      "class": "deepin"
+    },
+    {
+      "key": "Kali",
+      "class": "kali"
+    },
+    {
+      "key": "kali",
+      "class": "kali"
+    },
+    {
+      "key": "KALI",
+      "class": "kali"
+    },
+    {
+      "key": "Parrot",
+      "class": "parrot"
+    },
+    {
+      "key": "parrot",
+      "class": "parrot"
+    },
+    {
+      "key": "SteamOS",
+      "class": "steamos"
+    },
+    {
+      "key": "steamos",
+      "class": "steamos"
+    },
+    {
+      "key": "steamdeck",
+      "class": "steamos"
+    },
+    {
+      "key": "SteamDeck",
+      "class": "steamos"
+    },
+    {
+      "key": "blendOS",
+      "class": "blendos"
+    },
+    {
+      "key": "blendos",
+      "class": "blendos"
+    },
+    {
+      "key": "BlendOS",
+      "class": "blendos"
+    },
+    {
+      "key": "siduction",
+      "class": "siduction"
+    },
+    {
+      "key": "BunsenLabs",
+      "class": "bunsenlabs"
+    },
+    {
+      "key": "bunsenlabs",
+      "class": "bunsenlabs"
+    },
+    {
+      "key": "Bunsenlabs",
+      "class": "bunsenlabs"
+    },
+    {
+      "key": "Netrunner",
+      "class": "netrunner"
+    },
+    {
+      "key": "netrunner",
+      "class": "netrunner"
+    },
+    {
+      "key": "Knoppix",
+      "class": "knoppix"
+    },
+    {
+      "key": "knoppix",
+      "class": "knoppix"
+    },
+    {
+      "key": "KNOPPIX",
+      "class": "knoppix"
+    },
+    {
+      "key": "grml",
+      "class": "grml"
+    },
+    {
+      "key": "Grml",
+      "class": "grml"
+    },
+    {
+      "key": "Finnix",
+      "class": "finnix"
+    },
+    {
+      "key": "finnix",
+      "class": "finnix"
+    },
+    {
+      "key": "SolydX",
+      "class": "solydxk"
+    },
+    {
+      "key": "solydx",
+      "class": "solydxk"
+    },
+    {
+      "key": "SolydK",
+      "class": "solydxk"
+    },
+    {
+      "key": "solydk",
+      "class": "solydxk"
+    },
+    {
+      "key": "Solyd",
+      "class": "solydxk"
+    },
+    {
+      "key": "Whonix",
+      "class": "whonix"
+    },
+    {
+      "key": "whonix",
+      "class": "whonix"
+    },
+    {
+      "key": "Tsurugi",
+      "class": "tsurugi"
+    },
+    {
+      "key": "tsurugi",
+      "class": "tsurugi"
+    },
+    {
+      "key": "CAINE",
+      "class": "caine"
+    },
+    {
+      "key": "caine",
+      "class": "caine"
+    },
+    {
+      "key": "DEFT-",
+      "class": "deft"
+    },
+    {
+      "key": "DEFT ",
+      "class": "deft"
+    },
+    {
+      "key": "DEFT_",
+      "class": "deft"
+    },
+    {
+      "key": "Deft-",
+      "class": "deft"
+    },
+    {
+      "key": "Deft ",
+      "class": "deft"
+    },
+    {
+      "key": "Deft_",
+      "class": "deft"
+    },
+    {
+      "key": "DragonOS",
+      "class": "dragonos"
+    },
+    {
+      "key": "dragonos",
+      "class": "dragonos"
+    },
+    {
+      "key": "Makulu",
+      "class": "makulu"
+    },
+    {
+      "key": "makulu",
+      "class": "makulu"
+    },
+    {
+      "key": "LXLE",
+      "class": "lxle"
+    },
+    {
+      "key": "Septor",
+      "class": "septor"
+    },
+    {
+      "key": "septor",
+      "class": "septor"
+    },
+    {
+      "key": "Linuxfx",
+      "class": "linuxfx"
+    },
+    {
+      "key": "linuxfx",
+      "class": "linuxfx"
+    },
+    {
+      "key": "Armbian",
+      "class": "armbian"
+    },
+    {
+      "key": "armbian",
+      "class": "armbian"
+    },
+    {
+      "key": "Mobian",
+      "class": "mobian"
+    },
+    {
+      "key": "mobian",
+      "class": "mobian"
+    },
+    {
+      "key": "postmarketOS",
+      "class": "postmarketos"
+    },
+    {
+      "key": "postmarketos",
+      "class": "postmarketos"
+    },
+    {
+      "key": "HamoniKR",
+      "class": "hamonikr"
+    },
+    {
+      "key": "hamonikr",
+      "class": "hamonikr"
+    },
+    {
+      "key": "Hamonikr",
+      "class": "hamonikr"
+    },
+    {
+      "key": "Univention",
+      "class": "univention"
+    },
+    {
+      "key": "univention",
+      "class": "univention"
+    },
+    {
+      "key": "UCS-",
+      "class": "univention"
+    },
+    {
+      "key": "UCS ",
+      "class": "univention"
+    },
+    {
+      "key": "UCS_",
+      "class": "univention"
+    },
+    {
+      "key": "Zentyal",
+      "class": "zentyal"
+    },
+    {
+      "key": "zentyal",
+      "class": "zentyal"
+    },
+    {
+      "key": "VyOS",
+      "class": "vyos"
+    },
+    {
+      "key": "vyos",
+      "class": "vyos"
+    },
+    {
+      "key": "Volumio",
+      "class": "volumio"
+    },
+    {
+      "key": "volumio",
+      "class": "volumio"
+    },
+    {
+      "key": "DietPi",
+      "class": "dietpi"
+    },
+    {
+      "key": "dietpi",
+      "class": "dietpi"
+    },
+    {
+      "key": "haos",
+      "class": "homeassistant"
+    },
+    {
+      "key": "HAOS",
+      "class": "homeassistant"
+    },
+    {
+      "key": "Home-Assistant",
+      "class": "homeassistant"
+    },
+    {
+      "key": "home-assistant",
+      "class": "homeassistant"
+    },
+    {
+      "key": "Home Assistant",
+      "class": "homeassistant"
+    },
+    {
+      "key": "home assistant",
+      "class": "homeassistant"
+    },
+    {
+      "key": "Home_Assistant",
+      "class": "homeassistant"
+    },
+    {
+      "key": "home_assistant",
+      "class": "homeassistant"
+    },
+    {
+      "key": "HomeAssistant",
+      "class": "homeassistant"
+    },
+    {
+      "key": "homeassistant",
+      "class": "homeassistant"
+    },
+    {
+      "key": "OpenWrt",
+      "class": "openwrt"
+    },
+    {
+      "key": "openwrt",
+      "class": "openwrt"
+    },
+    {
+      "key": "LibreELEC",
+      "class": "libreelec"
+    },
+    {
+      "key": "libreelec",
+      "class": "libreelec"
+    },
+    {
+      "key": "OSMC",
+      "class": "osmc"
+    },
+    {
+      "key": "CoreELEC",
+      "class": "coreelec"
+    },
+    {
+      "key": "coreelec",
+      "class": "coreelec"
+    },
+    {
+      "key": "moOde",
+      "class": "moode"
+    },
+    {
+      "key": "moode",
+      "class": "moode"
+    },
+    {
+      "key": "EmuELEC",
+      "class": "emuelec"
+    },
+    {
+      "key": "emuelec",
+      "class": "emuelec"
+    },
+    {
+      "key": "ROCKNIX",
+      "class": "rocknix"
+    },
+    {
+      "key": "rocknix",
+      "class": "rocknix"
+    },
+    {
+      "key": "JELOS",
+      "class": "rocknix"
+    },
+    {
+      "key": "AVLinux",
+      "class": "avlinux"
+    },
+    {
+      "key": "avlinux",
+      "class": "avlinux"
+    },
+    {
+      "key": "AV-Linux",
+      "class": "avlinux"
+    },
+    {
+      "key": "av-linux",
+      "class": "avlinux"
+    },
+    {
+      "key": "AV Linux",
+      "class": "avlinux"
+    },
+    {
+      "key": "av linux",
+      "class": "avlinux"
+    },
+    {
+      "key": "AV_Linux",
+      "class": "avlinux"
+    },
+    {
+      "key": "av_linux",
+      "class": "avlinux"
+    },
+    {
+      "key": "openKylin",
+      "class": "openkylin"
+    },
+    {
+      "key": "openkylin",
+      "class": "openkylin"
+    },
+    {
+      "key": "UOS-",
+      "class": "uos"
+    },
+    {
+      "key": "UOS ",
+      "class": "uos"
+    },
+    {
+      "key": "UOS_",
+      "class": "uos"
+    },
+    {
+      "key": "Uniontech",
+      "class": "uos"
+    },
+    {
+      "key": "uniontech",
+      "class": "uos"
+    },
+    {
+      "key": "Boot-Repair",
+      "class": "boot-repair"
+    },
+    {
+      "key": "boot-repair",
+      "class": "boot-repair"
+    },
+    {
+      "key": "Boot Repair",
+      "class": "boot-repair"
+    },
+    {
+      "key": "boot repair",
+      "class": "boot-repair"
+    },
+    {
+      "key": "Boot_Repair",
+      "class": "boot-repair"
+    },
+    {
+      "key": "boot_repair",
+      "class": "boot-repair"
+    },
+    {
+      "key": "Wifislax",
+      "class": "wifislax"
+    },
+    {
+      "key": "wifislax",
+      "class": "wifislax"
+    },
+    {
+      "key": "Webconverger",
+      "class": "webconverger"
+    },
+    {
+      "key": "webconverger",
+      "class": "webconverger"
+    },
+    {
+      "key": "Linspire",
+      "class": "linspire"
+    },
+    {
+      "key": "linspire",
+      "class": "linspire"
+    },
+    {
+      "key": "Astra-Linux",
+      "class": "astra"
+    },
+    {
+      "key": "astra-linux",
+      "class": "astra"
+    },
+    {
+      "key": "Astra Linux",
+      "class": "astra"
+    },
+    {
+      "key": "astra linux",
+      "class": "astra"
+    },
+    {
+      "key": "Astra_Linux",
+      "class": "astra"
+    },
+    {
+      "key": "astra_linux",
+      "class": "astra"
+    },
+    {
+      "key": "AstraLinux",
+      "class": "astra"
+    },
+    {
+      "key": "astralinux",
+      "class": "astra"
+    },
+    {
+      "key": "Debian",
+      "class": "debian"
+    },
+    {
+      "key": "debian",
+      "class": "debian"
+    },
+    {
+      "key": "DEBIAN",
+      "class": "debian"
+    },
+    {
+      "key": "Omarchy",
+      "class": "omarchy"
+    },
+    {
+      "key": "omarchy",
+      "class": "omarchy"
+    },
+    {
+      "key": "OMARCHY",
+      "class": "omarchy"
+    },
+    {
+      "key": "BlackArch",
+      "class": "blackarch"
+    },
+    {
+      "key": "blackarch",
+      "class": "blackarch"
+    },
+    {
+      "key": "Blackarch",
+      "class": "blackarch"
+    },
+    {
+      "key": "EndeavourOS",
+      "class": "endeavouros"
+    },
+    {
+      "key": "endeavouros",
+      "class": "endeavouros"
+    },
+    {
+      "key": "Endeavour",
+      "class": "endeavouros"
+    },
+    {
+      "key": "endeavour",
+      "class": "endeavouros"
+    },
+    {
+      "key": "Manjaro",
+      "class": "manjaro"
+    },
+    {
+      "key": "manjaro",
+      "class": "manjaro"
+    },
+    {
+      "key": "CachyOS",
+      "class": "cachyos"
+    },
+    {
+      "key": "cachyos",
+      "class": "cachyos"
+    },
+    {
+      "key": "Cachy",
+      "class": "cachyos"
+    },
+    {
+      "key": "cachy",
+      "class": "cachyos"
+    },
+    {
+      "key": "Garuda",
+      "class": "garuda"
+    },
+    {
+      "key": "garuda",
+      "class": "garuda"
+    },
+    {
+      "key": "Archcraft",
+      "class": "archcraft"
+    },
+    {
+      "key": "archcraft",
+      "class": "archcraft"
+    },
+    {
+      "key": "ArchBang",
+      "class": "archbang"
+    },
+    {
+      "key": "archbang",
+      "class": "archbang"
+    },
+    {
+      "key": "ArchLabs",
+      "class": "archlabs"
+    },
+    {
+      "key": "archlabs",
+      "class": "archlabs"
+    },
+    {
+      "key": "Bluestar",
+      "class": "bluestar"
+    },
+    {
+      "key": "bluestar",
+      "class": "bluestar"
+    },
+    {
+      "key": "Parabola",
+      "class": "parabola"
+    },
+    {
+      "key": "parabola",
+      "class": "parabola"
+    },
+    {
+      "key": "Hyperbola",
+      "class": "hyperbola"
+    },
+    {
+      "key": "hyperbola",
+      "class": "hyperbola"
+    },
+    {
+      "key": "BigLinux",
+      "class": "biglinux"
+    },
+    {
+      "key": "biglinux",
+      "class": "biglinux"
+    },
+    {
+      "key": "Biglinux",
+      "class": "biglinux"
+    },
+    {
+      "key": "Mabox",
+      "class": "mabox"
+    },
+    {
+      "key": "Archman",
+      "class": "archman"
+    },
+    {
+      "key": "archman",
+      "class": "archman"
+    },
+    {
+      "key": "XeroLinux",
+      "class": "xerolinux"
+    },
+    {
+      "key": "xerolinux",
+      "class": "xerolinux"
+    },
+    {
+      "key": "Xero",
+      "class": "xerolinux"
+    },
+    {
+      "key": "Chakra",
+      "class": "chakra"
+    },
+    {
+      "key": "chakra",
+      "class": "chakra"
+    },
+    {
+      "key": "instantOS",
+      "class": "instantos"
+    },
+    {
+      "key": "instantos",
+      "class": "instantos"
+    },
+    {
+      "key": "Obarun",
+      "class": "obarun"
+    },
+    {
+      "key": "obarun",
+      "class": "obarun"
+    },
+    {
+      "key": "Namib",
+      "class": "namib"
+    },
+    {
+      "key": "Ctlos",
+      "class": "ctlos"
+    },
+    {
+      "key": "ArchEx",
+      "class": "archex"
+    },
+    {
+      "key": "archex",
+      "class": "archex"
+    },
+    {
+      "key": "BigOcean",
+      "class": "blendos-arch"
+    },
+    {
+      "key": "bigocean",
+      "class": "blendos-arch"
+    },
+    {
+      "key": "Bigocean",
+      "class": "blendos-arch"
+    },
+    {
+      "key": "Hyprarch",
+      "class": "hyprarch"
+    },
+    {
+      "key": "hyprarch",
+      "class": "hyprarch"
+    },
+    {
+      "key": "Fenix",
+      "class": "rebornos-fenix"
+    },
+    {
+      "key": "Crystal-Linux",
+      "class": "crystal-arch"
+    },
+    {
+      "key": "crystal-linux",
+      "class": "crystal-arch"
+    },
+    {
+      "key": "Crystal Linux",
+      "class": "crystal-arch"
+    },
+    {
+      "key": "crystal linux",
+      "class": "crystal-arch"
+    },
+    {
+      "key": "Crystal_Linux",
+      "class": "crystal-arch"
+    },
+    {
+      "key": "crystal_linux",
+      "class": "crystal-arch"
+    },
+    {
+      "key": "ArchBox",
+      "class": "archbox"
+    },
+    {
+      "key": "archbox",
+      "class": "archbox"
+    },
+    {
+      "key": "Arkane",
+      "class": "arkane"
+    },
+    {
+      "key": "arkane",
+      "class": "arkane"
+    },
+    {
+      "key": "Ataraxia",
+      "class": "ataraxia"
+    },
+    {
+      "key": "ataraxia",
+      "class": "ataraxia"
+    },
+    {
+      "key": "archlinux",
+      "class": "arch"
+    },
+    {
+      "key": "ArchLinux",
+      "class": "arch"
+    },
+    {
+      "key": "Arch Linux",
+      "class": "arch"
+    },
+    {
+      "key": "Arch",
+      "class": "arch"
+    },
+    {
+      "key": "arch-",
+      "class": "arch"
+    },
+    {
+      "key": "Aeon",
+      "class": "opensuse-aeon"
+    },
+    {
+      "key": "Kalpa",
+      "class": "opensuse-kalpa"
+    },
+    {
+      "key": "MicroOS",
+      "class": "opensuse-microos"
+    },
+    {
+      "key": "microos",
+      "class": "opensuse-microos"
+    },
+    {
+      "key": "Leap-Micro",
+      "class": "opensuse-leap-micro"
+    },
+    {
+      "key": "leap-micro",
+      "class": "opensuse-leap-micro"
+    },
+    {
+      "key": "Leap Micro",
+      "class": "opensuse-leap-micro"
+    },
+    {
+      "key": "leap micro",
+      "class": "opensuse-leap-micro"
+    },
+    {
+      "key": "Leap_Micro",
+      "class": "opensuse-leap-micro"
+    },
+    {
+      "key": "leap_micro",
+      "class": "opensuse-leap-micro"
+    },
+    {
+      "key": "Slowroll",
+      "class": "opensuse-slowroll"
+    },
+    {
+      "key": "slowroll",
+      "class": "opensuse-slowroll"
+    },
+    {
+      "key": "SLES",
+      "class": "suse-sles"
+    },
+    {
+      "key": "SLED",
+      "class": "suse-sles"
+    },
+    {
+      "key": "SUSE-Linux",
+      "class": "suse-sles"
+    },
+    {
+      "key": "suse-linux",
+      "class": "suse-sles"
+    },
+    {
+      "key": "SUSE Linux",
+      "class": "suse-sles"
+    },
+    {
+      "key": "suse linux",
+      "class": "suse-sles"
+    },
+    {
+      "key": "SUSE_Linux",
+      "class": "suse-sles"
+    },
+    {
+      "key": "suse_linux",
+      "class": "suse-sles"
+    },
+    {
+      "key": "openSUSE-Tumbleweed",
+      "class": "opensuse-tumbleweed"
+    },
+    {
+      "key": "openSUSE Tumbleweed",
+      "class": "opensuse-tumbleweed"
+    },
+    {
+      "key": "Tumbleweed",
+      "class": "opensuse-tumbleweed"
+    },
+    {
+      "key": "tumbleweed",
+      "class": "opensuse-tumbleweed"
+    },
+    {
+      "key": "openSUSE-Leap",
+      "class": "opensuse-leap"
+    },
+    {
+      "key": "openSUSE Leap",
+      "class": "opensuse-leap"
+    },
+    {
+      "key": "opensuse-leap",
+      "class": "opensuse-leap"
+    },
+    {
+      "key": "Leap-",
+      "class": "opensuse-leap"
+    },
+    {
+      "key": "openSUSE",
+      "class": "opensuse"
+    },
+    {
+      "key": "opensuse",
+      "class": "opensuse"
+    },
+    {
+      "key": "OpenSUSE",
+      "class": "opensuse"
+    },
+    {
+      "key": "OpenSuse",
+      "class": "opensuse"
+    },
+    {
+      "key": "Opensuse",
+      "class": "opensuse"
+    },
+    {
+      "key": "TencentOS",
+      "class": "tencentos"
+    },
+    {
+      "key": "tencentos",
+      "class": "tencentos"
+    },
+    {
+      "key": "CentOS-Stream",
+      "class": "centos-stream"
+    },
+    {
+      "key": "centos-stream",
+      "class": "centos-stream"
+    },
+    {
+      "key": "CentOS Stream",
+      "class": "centos-stream"
+    },
+    {
+      "key": "centos stream",
+      "class": "centos-stream"
+    },
+    {
+      "key": "CentOS_Stream",
+      "class": "centos-stream"
+    },
+    {
+      "key": "centos_stream",
+      "class": "centos-stream"
+    },
+    {
+      "key": "CentOS",
+      "class": "centos"
+    },
+    {
+      "key": "centos",
+      "class": "centos"
+    },
+    {
+      "key": "CENTOS",
+      "class": "centos"
+    },
+    {
+      "key": "Scientific",
+      "class": "scientific"
+    },
+    {
+      "key": "scientific",
+      "class": "scientific"
+    },
+    {
+      "key": "Amazon-Linux",
+      "class": "amazon-linux"
+    },
+    {
+      "key": "amazon-linux",
+      "class": "amazon-linux"
+    },
+    {
+      "key": "Amazon Linux",
+      "class": "amazon-linux"
+    },
+    {
+      "key": "amazon linux",
+      "class": "amazon-linux"
+    },
+    {
+      "key": "Amazon_Linux",
+      "class": "amazon-linux"
+    },
+    {
+      "key": "amazon_linux",
+      "class": "amazon-linux"
+    },
+    {
+      "key": "AmazonLinux",
+      "class": "amazon-linux"
+    },
+    {
+      "key": "amazonlinux",
+      "class": "amazon-linux"
+    },
+    {
+      "key": "al2023",
+      "class": "amazon-linux"
+    },
+    {
+      "key": "openEuler",
+      "class": "openeuler"
+    },
+    {
+      "key": "openeuler",
+      "class": "openeuler"
+    },
+    {
+      "key": "EulerOS",
+      "class": "openeuler"
+    },
+    {
+      "key": "euleros",
+      "class": "openeuler"
+    },
+    {
+      "key": "Anolis",
+      "class": "anolis"
+    },
+    {
+      "key": "anolis",
+      "class": "anolis"
+    },
+    {
+      "key": "OpenAnolis",
+      "class": "anolis"
+    },
+    {
+      "key": "openanolis",
+      "class": "anolis"
+    },
+    {
+      "key": "EuroLinux",
+      "class": "eurolinux"
+    },
+    {
+      "key": "eurolinux",
+      "class": "eurolinux"
+    },
+    {
+      "key": "Eurolinux",
+      "class": "eurolinux"
+    },
+    {
+      "key": "ROSA",
+      "class": "rosa"
+    },
+    {
+      "key": "Rosa-Linux",
+      "class": "rosa"
+    },
+    {
+      "key": "rosa-linux",
+      "class": "rosa"
+    },
+    {
+      "key": "Rosa Linux",
+      "class": "rosa"
+    },
+    {
+      "key": "rosa linux",
+      "class": "rosa"
+    },
+    {
+      "key": "Rosa_Linux",
+      "class": "rosa"
+    },
+    {
+      "key": "rosa_linux",
+      "class": "rosa"
+    },
+    {
+      "key": "ALT-Linux",
+      "class": "altlinux"
+    },
+    {
+      "key": "alt-linux",
+      "class": "altlinux"
+    },
+    {
+      "key": "ALT Linux",
+      "class": "altlinux"
+    },
+    {
+      "key": "alt linux",
+      "class": "altlinux"
+    },
+    {
+      "key": "ALT_Linux",
+      "class": "altlinux"
+    },
+    {
+      "key": "alt_linux",
+      "class": "altlinux"
+    },
+    {
+      "key": "ALTLinux",
+      "class": "altlinux"
+    },
+    {
+      "key": "altlinux",
+      "class": "altlinux"
+    },
+    {
+      "key": "alt-workstation",
+      "class": "altlinux"
+    },
+    {
+      "key": "alt workstation",
+      "class": "altlinux"
+    },
+    {
+      "key": "alt_workstation",
+      "class": "altlinux"
+    },
+    {
+      "key": "alt-p",
+      "class": "altlinux"
+    },
+    {
+      "key": "alt p",
+      "class": "altlinux"
+    },
+    {
+      "key": "alt_p",
+      "class": "altlinux"
+    },
+    {
+      "key": "alt-kworkstation",
+      "class": "altlinux"
+    },
+    {
+      "key": "alt kworkstation",
+      "class": "altlinux"
+    },
+    {
+      "key": "alt_kworkstation",
+      "class": "altlinux"
+    },
+    {
+      "key": "Photon",
+      "class": "photon"
+    },
+    {
+      "key": "photon",
+      "class": "photon"
+    },
+    {
+      "key": "Azure-Linux",
+      "class": "azure-linux"
+    },
+    {
+      "key": "azure-linux",
+      "class": "azure-linux"
+    },
+    {
+      "key": "Azure Linux",
+      "class": "azure-linux"
+    },
+    {
+      "key": "azure linux",
+      "class": "azure-linux"
+    },
+    {
+      "key": "Azure_Linux",
+      "class": "azure-linux"
+    },
+    {
+      "key": "azure_linux",
+      "class": "azure-linux"
+    },
+    {
+      "key": "CBL-Mariner",
+      "class": "azure-linux"
+    },
+    {
+      "key": "cbl-mariner",
+      "class": "azure-linux"
+    },
+    {
+      "key": "CBL Mariner",
+      "class": "azure-linux"
+    },
+    {
+      "key": "cbl mariner",
+      "class": "azure-linux"
+    },
+    {
+      "key": "CBL_Mariner",
+      "class": "azure-linux"
+    },
+    {
+      "key": "cbl_mariner",
+      "class": "azure-linux"
+    },
+    {
+      "key": "Mariner",
+      "class": "azure-linux"
+    },
+    {
+      "key": "mariner",
+      "class": "azure-linux"
+    },
+    {
+      "key": "NavyLinux",
+      "class": "navy"
+    },
+    {
+      "key": "navylinux",
+      "class": "navy"
+    },
+    {
+      "key": "ClearOS",
+      "class": "clearos"
+    },
+    {
+      "key": "clearos",
+      "class": "clearos"
+    },
+    {
+      "key": "NethServer",
+      "class": "nethserver"
+    },
+    {
+      "key": "nethserver",
+      "class": "nethserver"
+    },
+    {
+      "key": "Rockstor",
+      "class": "rockstor"
+    },
+    {
+      "key": "rockstor",
+      "class": "rockstor"
+    },
+    {
+      "key": "IPFire",
+      "class": "ipfire"
+    },
+    {
+      "key": "ipfire",
+      "class": "ipfire"
+    },
+    {
+      "key": "Springdale",
+      "class": "springdale"
+    },
+    {
+      "key": "springdale",
+      "class": "springdale"
+    },
+    {
+      "key": "RED-OS",
+      "class": "redos"
+    },
+    {
+      "key": "red-os",
+      "class": "redos"
+    },
+    {
+      "key": "RED OS",
+      "class": "redos"
+    },
+    {
+      "key": "red os",
+      "class": "redos"
+    },
+    {
+      "key": "RED_OS",
+      "class": "redos"
+    },
+    {
+      "key": "red_os",
+      "class": "redos"
+    },
+    {
+      "key": "REDOS",
+      "class": "redos"
+    },
+    {
+      "key": "RedOS",
+      "class": "redos"
+    },
+    {
+      "key": "Kitten",
+      "class": "almalinux-kitten"
+    },
+    {
+      "key": "kitten",
+      "class": "almalinux-kitten"
+    },
+    {
+      "key": "VzLinux",
+      "class": "vzlinux"
+    },
+    {
+      "key": "vzlinux",
+      "class": "vzlinux"
+    },
+    {
+      "key": "Vzlinux",
+      "class": "vzlinux"
+    },
+    {
+      "key": "AlmaLinux",
+      "class": "alma"
+    },
+    {
+      "key": "almalinux",
+      "class": "alma"
+    },
+    {
+      "key": "Alma",
+      "class": "alma"
+    },
+    {
+      "key": "Rocky",
+      "class": "rocky"
+    },
+    {
+      "key": "rocky",
+      "class": "rocky"
+    },
+    {
+      "key": "OracleLinux",
+      "class": "oracle-linux"
+    },
+    {
+      "key": "Oracle Linux",
+      "class": "oracle-linux"
+    },
+    {
+      "key": "Oracle-Linux",
+      "class": "oracle-linux"
+    },
+    {
+      "key": "oraclelinux",
+      "class": "oracle-linux"
+    },
+    {
+      "key": "oracle-linux",
+      "class": "oracle-linux"
+    },
+    {
+      "key": "rhel",
+      "class": "rhel"
+    },
+    {
+      "key": "RHEL",
+      "class": "rhel"
+    },
+    {
+      "key": "Red Hat",
+      "class": "rhel"
+    },
+    {
+      "key": "RedHat",
+      "class": "rhel"
+    },
+    {
+      "key": "Gentoo",
+      "class": "gentoo"
+    },
+    {
+      "key": "gentoo",
+      "class": "gentoo"
+    },
+    {
+      "key": "install-amd64-minimal",
+      "class": "gentoo"
+    },
+    {
+      "key": "livegui-amd64",
+      "class": "gentoo"
+    },
+    {
+      "key": "void-",
+      "class": "void"
+    },
+    {
+      "key": "Void",
+      "class": "void"
+    },
+    {
+      "key": "voidlinux",
+      "class": "void"
+    },
+    {
+      "key": "Solus",
+      "class": "solus"
+    },
+    {
+      "key": "solus",
+      "class": "solus"
+    },
+    {
+      "key": "clear-linux",
+      "class": "clear-linux"
+    },
+    {
+      "key": "Clear Linux",
+      "class": "clear-linux"
+    },
+    {
+      "key": "ClearLinux",
+      "class": "clear-linux"
+    },
+    {
+      "key": "clear-",
+      "class": "clear-linux"
+    },
+    {
+      "key": "nixos",
+      "class": "nixos"
+    },
+    {
+      "key": "NixOS",
+      "class": "nixos"
+    },
+    {
+      "key": "Nixos",
+      "class": "nixos"
+    },
+    {
+      "key": "Penguin",
+      "class": "penguin"
+    },
+    {
+      "key": "penguin",
+      "class": "penguin"
+    },
+    {
+      "key": "egg-of",
+      "class": "penguin"
+    },
+    {
+      "key": "Cutefish",
+      "class": "cutefish"
+    },
+    {
+      "key": "cutefish",
+      "class": "cutefish"
+    },
+    {
+      "key": "CutefishOS",
+      "class": "cutefish"
+    },
+    {
+      "key": "Cutefish_OS",
+      "class": "cutefish"
+    },
+    {
+      "key": "Cutefish-OS",
+      "class": "cutefish"
+    },
+    {
+      "key": "LordOS",
+      "class": "lordos"
+    },
+    {
+      "key": "Lord OS",
+      "class": "lordos"
+    },
+    {
+      "key": "Lord-OS",
+      "class": "lordos"
+    },
+    {
+      "key": "Lord_OS",
+      "class": "lordos"
+    },
+    {
+      "key": "lordos",
+      "class": "lordos"
+    },
+    {
+      "key": "Peppermint",
+      "class": "peppermint"
+    },
+    {
+      "key": "peppermint",
+      "class": "peppermint"
+    },
+    {
+      "key": "Q4OS",
+      "class": "q4os"
+    },
+    {
+      "key": "q4os",
+      "class": "q4os"
+    },
+    {
+      "key": "Bodhi",
+      "class": "bodhi"
+    },
+    {
+      "key": "bodhi",
+      "class": "bodhi"
+    },
+    {
+      "key": "antiX",
+      "class": "antix"
+    },
+    {
+      "key": "antix",
+      "class": "antix"
+    },
+    {
+      "key": "AntiX",
+      "class": "antix"
+    },
+    {
+      "key": "ANTIX",
+      "class": "antix"
+    },
+    {
+      "key": "Sparky",
+      "class": "sparky"
+    },
+    {
+      "key": "sparky",
+      "class": "sparky"
+    },
+    {
+      "key": "Devuan",
+      "class": "devuan"
+    },
+    {
+      "key": "devuan",
+      "class": "devuan"
+    },
+    {
+      "key": "Kodachi",
+      "class": "kodachi"
+    },
+    {
+      "key": "kodachi",
+      "class": "kodachi"
+    },
+    {
+      "key": "PureOS",
+      "class": "pureos"
+    },
+    {
+      "key": "pureos",
+      "class": "pureos"
+    },
+    {
+      "key": "Pure OS",
+      "class": "pureos"
+    },
+    {
+      "key": "Trisquel",
+      "class": "trisquel"
+    },
+    {
+      "key": "trisquel",
+      "class": "trisquel"
+    },
+    {
+      "key": "raspios",
+      "class": "raspberrypi-os"
+    },
+    {
+      "key": "Raspberry",
+      "class": "raspberrypi-os"
+    },
+    {
+      "key": "raspberry",
+      "class": "raspberrypi-os"
+    },
+    {
+      "key": "RaspberryPi",
+      "class": "raspberrypi-os"
+    },
+    {
+      "key": "Raspbian",
+      "class": "raspberrypi-os"
+    },
+    {
+      "key": "raspbian",
+      "class": "raspberrypi-os"
+    },
+    {
+      "key": "Nitrux",
+      "class": "nitrux"
+    },
+    {
+      "key": "nitrux",
+      "class": "nitrux"
+    },
+    {
+      "key": "LinuxLite",
+      "class": "linux-lite"
+    },
+    {
+      "key": "Linux Lite",
+      "class": "linux-lite"
+    },
+    {
+      "key": "linux-lite",
+      "class": "linux-lite"
+    },
+    {
+      "key": "Linux_Lite",
+      "class": "linux-lite"
+    },
+    {
+      "key": "linuxlite",
+      "class": "linux-lite"
+    },
+    {
+      "key": "Vanilla",
+      "class": "vanilla"
+    },
+    {
+      "key": "vanilla",
+      "class": "vanilla"
+    },
+    {
+      "key": "Chimera-Linux",
+      "class": "chimera-linux"
+    },
+    {
+      "key": "chimera-linux",
+      "class": "chimera-linux"
+    },
+    {
+      "key": "Chimera Linux",
+      "class": "chimera-linux"
+    },
+    {
+      "key": "chimera linux",
+      "class": "chimera-linux"
+    },
+    {
+      "key": "Chimera_Linux",
+      "class": "chimera-linux"
+    },
+    {
+      "key": "chimera_linux",
+      "class": "chimera-linux"
+    },
+    {
+      "key": "ChimeraOS",
+      "class": "chimeraos"
+    },
+    {
+      "key": "chimeraos",
+      "class": "chimeraos"
+    },
+    {
+      "key": "Chimera",
+      "class": "chimeraos"
+    },
+    {
+      "key": "Artix",
+      "class": "artix"
+    },
+    {
+      "key": "artix",
+      "class": "artix"
+    },
+    {
+      "key": "ArcoLinux",
+      "class": "arcolinux"
+    },
+    {
+      "key": "arcolinux",
+      "class": "arcolinux"
+    },
+    {
+      "key": "Arco",
+      "class": "arcolinux"
+    },
+    {
+      "key": "PCLinuxOS",
+      "class": "pclinuxos"
+    },
+    {
+      "key": "pclinuxos",
+      "class": "pclinuxos"
+    },
+    {
+      "key": "PCLOS",
+      "class": "pclinuxos"
+    },
+    {
+      "key": "pclos",
+      "class": "pclinuxos"
+    },
+    {
+      "key": "Mageia",
+      "class": "mageia"
+    },
+    {
+      "key": "mageia",
+      "class": "mageia"
+    },
+    {
+      "key": "OpenMandriva",
+      "class": "openmandriva"
+    },
+    {
+      "key": "openmandriva",
+      "class": "openmandriva"
+    },
+    {
+      "key": "ROME-",
+      "class": "openmandriva"
+    },
+    {
+      "key": "Mandriva",
+      "class": "openmandriva"
+    },
+    {
+      "key": "Slackware",
+      "class": "slackware"
+    },
+    {
+      "key": "slackware",
+      "class": "slackware"
+    },
+    {
+      "key": "Slax",
+      "class": "slax"
+    },
+    {
+      "key": "slax",
+      "class": "slax"
+    },
+    {
+      "key": "alpine",
+      "class": "alpine"
+    },
+    {
+      "key": "Alpine",
+      "class": "alpine"
+    },
+    {
+      "key": "TinyCore",
+      "class": "tinycore"
+    },
+    {
+      "key": "tinycore",
+      "class": "tinycore"
+    },
+    {
+      "key": "CorePlus",
+      "class": "tinycore"
+    },
+    {
+      "key": "CorePure",
+      "class": "tinycore"
+    },
+    {
+      "key": "Tiny_Core",
+      "class": "tinycore"
+    },
+    {
+      "key": "Puppy",
+      "class": "puppy"
+    },
+    {
+      "key": "puppy",
+      "class": "puppy"
+    },
+    {
+      "key": "FossaPup",
+      "class": "puppy"
+    },
+    {
+      "key": "BookwormPup",
+      "class": "puppy"
+    },
+    {
+      "key": "TrixiePup",
+      "class": "puppy"
+    },
+    {
+      "key": "S15Pup",
+      "class": "puppy"
+    },
+    {
+      "key": "tails-",
+      "class": "tails"
+    },
+    {
+      "key": "Tails",
+      "class": "tails"
+    },
+    {
+      "key": "TAILS",
+      "class": "tails"
+    },
+    {
+      "key": "Qubes",
+      "class": "qubes"
+    },
+    {
+      "key": "qubes",
+      "class": "qubes"
+    },
+    {
+      "key": "RebornOS",
+      "class": "rebornos"
+    },
+    {
+      "key": "rebornos",
+      "class": "rebornos"
+    },
+    {
+      "key": "Reborn",
+      "class": "rebornos"
+    },
+    {
+      "key": "Athena",
+      "class": "athenaos"
+    },
+    {
+      "key": "athena",
+      "class": "athenaos"
+    },
+    {
+      "key": "Crystal",
+      "class": "crystal"
+    },
+    {
+      "key": "crystal-",
+      "class": "crystal"
+    },
+    {
+      "key": "Pentoo",
+      "class": "pentoo"
+    },
+    {
+      "key": "pentoo",
+      "class": "pentoo"
+    },
+    {
+      "key": "BackBox",
+      "class": "backbox"
+    },
+    {
+      "key": "backbox",
+      "class": "backbox"
+    },
+    {
+      "key": "Kaisen",
+      "class": "kaisen"
+    },
+    {
+      "key": "kaisen",
+      "class": "kaisen"
+    },
+    {
+      "key": "Elive",
+      "class": "elive"
+    },
+    {
+      "key": "elive",
+      "class": "elive"
+    },
+    {
+      "key": "gnome_os",
+      "class": "gnome-os"
+    },
+    {
+      "key": "GNOME OS",
+      "class": "gnome-os"
+    },
+    {
+      "key": "gnome-os",
+      "class": "gnome-os"
+    },
+    {
+      "key": "GNOME_OS",
+      "class": "gnome-os"
+    },
+    {
+      "key": "gnome_nightly",
+      "class": "gnome-os"
+    },
+    {
+      "key": "Pardus",
+      "class": "pardus"
+    },
+    {
+      "key": "pardus",
+      "class": "pardus"
+    },
+    {
+      "key": "Feren",
+      "class": "feren"
+    },
+    {
+      "key": "feren",
+      "class": "feren"
+    },
+    {
+      "key": "Voyager",
+      "class": "voyager"
+    },
+    {
+      "key": "voyager",
+      "class": "voyager"
+    },
+    {
+      "key": "Regata",
+      "class": "regata"
+    },
+    {
+      "key": "regata",
+      "class": "regata"
+    },
+    {
+      "key": "Salix",
+      "class": "salix"
+    },
+    {
+      "key": "salix",
+      "class": "salix"
+    },
+    {
+      "key": "Zenwalk",
+      "class": "zenwalk"
+    },
+    {
+      "key": "zenwalk",
+      "class": "zenwalk"
+    },
+    {
+      "key": "Emmabuntus",
+      "class": "emmabuntus"
+    },
+    {
+      "key": "emmabuntus",
+      "class": "emmabuntus"
+    },
+    {
+      "key": "HoloISO",
+      "class": "holoiso"
+    },
+    {
+      "key": "holoiso",
+      "class": "holoiso"
+    },
+    {
+      "key": "Batocera",
+      "class": "batocera"
+    },
+    {
+      "key": "batocera",
+      "class": "batocera"
+    },
+    {
+      "key": "Recalbox",
+      "class": "recalbox"
+    },
+    {
+      "key": "recalbox",
+      "class": "recalbox"
+    },
+    {
+      "key": "RetroPie",
+      "class": "retropie"
+    },
+    {
+      "key": "retropie",
+      "class": "retropie"
+    },
+    {
+      "key": "Lakka",
+      "class": "lakka"
+    },
+    {
+      "key": "lakka",
+      "class": "lakka"
+    },
+    {
+      "key": "FreeBSD",
+      "class": "freebsd"
+    },
+    {
+      "key": "freebsd",
+      "class": "freebsd"
+    },
+    {
+      "key": "FREEBSD",
+      "class": "freebsd"
+    },
+    {
+      "key": "OpenBSD",
+      "class": "openbsd"
+    },
+    {
+      "key": "openbsd",
+      "class": "openbsd"
+    },
+    {
+      "key": "install7",
+      "class": "openbsd"
+    },
+    {
+      "key": "install8",
+      "class": "openbsd"
+    },
+    {
+      "key": "NetBSD",
+      "class": "netbsd"
+    },
+    {
+      "key": "netbsd",
+      "class": "netbsd"
+    },
+    {
+      "key": "GhostBSD",
+      "class": "ghostbsd"
+    },
+    {
+      "key": "ghostbsd",
+      "class": "ghostbsd"
+    },
+    {
+      "key": "proxmox-backup",
+      "class": "proxmox-backup"
+    },
+    {
+      "key": "proxmox backup",
+      "class": "proxmox-backup"
+    },
+    {
+      "key": "proxmox_backup",
+      "class": "proxmox-backup"
+    },
+    {
+      "key": "Proxmox-Backup",
+      "class": "proxmox-backup"
+    },
+    {
+      "key": "Proxmox Backup",
+      "class": "proxmox-backup"
+    },
+    {
+      "key": "Proxmox_Backup",
+      "class": "proxmox-backup"
+    },
+    {
+      "key": "proxmox-mail",
+      "class": "proxmox-mail"
+    },
+    {
+      "key": "proxmox mail",
+      "class": "proxmox-mail"
+    },
+    {
+      "key": "proxmox_mail",
+      "class": "proxmox-mail"
+    },
+    {
+      "key": "Proxmox",
+      "class": "proxmox"
+    },
+    {
+      "key": "proxmox",
+      "class": "proxmox"
+    },
+    {
+      "key": "TrueNAS",
+      "class": "truenas"
+    },
+    {
+      "key": "truenas",
+      "class": "truenas"
+    },
+    {
+      "key": "FreeNAS",
+      "class": "truenas"
+    },
+    {
+      "key": "OPNsense",
+      "class": "opnsense"
+    },
+    {
+      "key": "opnsense",
+      "class": "opnsense"
+    },
+    {
+      "key": "pfSense",
+      "class": "pfsense"
+    },
+    {
+      "key": "pfsense",
+      "class": "pfsense"
+    },
+    {
+      "key": "openmediavault",
+      "class": "openmediavault"
+    },
+    {
+      "key": "OpenMediaVault",
+      "class": "openmediavault"
+    },
+    {
+      "key": "macOS",
+      "class": "macos"
+    },
+    {
+      "key": "MacOS",
+      "class": "macos"
+    },
+    {
+      "key": "macos",
+      "class": "macos"
+    },
+    {
+      "key": "Hackintosh",
+      "class": "macos"
+    },
+    {
+      "key": "hackintosh",
+      "class": "macos"
+    },
+    {
+      "key": "OpenCore",
+      "class": "macos"
+    },
+    {
+      "key": "OSX",
+      "class": "macos"
+    },
+    {
+      "key": "Sonoma",
+      "class": "macos"
+    },
+    {
+      "key": "Sequoia",
+      "class": "macos"
+    },
+    {
+      "key": "ESXi",
+      "class": "esxi"
+    },
+    {
+      "key": "esxi",
+      "class": "esxi"
+    },
+    {
+      "key": "VMware-VMvisor",
+      "class": "esxi"
+    },
+    {
+      "key": "VMvisor",
+      "class": "esxi"
+    },
+    {
+      "key": "XCP-ng",
+      "class": "xcp-ng"
+    },
+    {
+      "key": "xcp-ng",
+      "class": "xcp-ng"
+    },
+    {
+      "key": "XCPng",
+      "class": "xcp-ng"
+    },
+    {
+      "key": "xcpng",
+      "class": "xcp-ng"
+    },
+    {
+      "key": "Unraid",
+      "class": "unraid"
+    },
+    {
+      "key": "unraid",
+      "class": "unraid"
+    },
+    {
+      "key": "DragonFly",
+      "class": "dragonfly"
+    },
+    {
+      "key": "dragonfly",
+      "class": "dragonfly"
+    },
+    {
+      "key": "Dragonfly",
+      "class": "dragonfly"
+    },
+    {
+      "key": "MidnightBSD",
+      "class": "midnightbsd"
+    },
+    {
+      "key": "midnightbsd",
+      "class": "midnightbsd"
+    },
+    {
+      "key": "NomadBSD",
+      "class": "nomadbsd"
+    },
+    {
+      "key": "nomadbsd",
+      "class": "nomadbsd"
+    },
+    {
+      "key": "HardenedBSD",
+      "class": "hardenedbsd"
+    },
+    {
+      "key": "hardenedbsd",
+      "class": "hardenedbsd"
+    },
+    {
+      "key": "XigmaNAS",
+      "class": "xigmanas"
+    },
+    {
+      "key": "xigmanas",
+      "class": "xigmanas"
+    },
+    {
+      "key": "helloSystem",
+      "class": "hellosystem"
+    },
+    {
+      "key": "hellosystem",
+      "class": "hellosystem"
+    },
+    {
+      "key": "hello-system",
+      "class": "hellosystem"
+    },
+    {
+      "key": "hello system",
+      "class": "hellosystem"
+    },
+    {
+      "key": "hello_system",
+      "class": "hellosystem"
+    },
+    {
+      "key": "FuryBSD",
+      "class": "furybsd"
+    },
+    {
+      "key": "furybsd",
+      "class": "furybsd"
+    },
+    {
+      "key": "OpenIndiana",
+      "class": "openindiana"
+    },
+    {
+      "key": "openindiana",
+      "class": "openindiana"
+    },
+    {
+      "key": "OmniOS",
+      "class": "omnios"
+    },
+    {
+      "key": "omnios",
+      "class": "omnios"
+    },
+    {
+      "key": "illumos",
+      "class": "illumos"
+    },
+    {
+      "key": "Solaris",
+      "class": "solaris"
+    },
+    {
+      "key": "solaris",
+      "class": "solaris"
+    },
+    {
+      "key": "MINIX",
+      "class": "minix"
+    },
+    {
+      "key": "Minix",
+      "class": "minix"
+    },
+    {
+      "key": "plan9",
+      "class": "plan9"
+    },
+    {
+      "key": "Plan9",
+      "class": "plan9"
+    },
+    {
+      "key": "9front",
+      "class": "plan9"
+    },
+    {
+      "key": "9Front",
+      "class": "plan9"
+    },
+    {
+      "key": "Redox",
+      "class": "redox"
+    },
+    {
+      "key": "redox",
+      "class": "redox"
+    },
+    {
+      "key": "Serenity",
+      "class": "serenityos"
+    },
+    {
+      "key": "serenity",
+      "class": "serenityos"
+    },
+    {
+      "key": "TempleOS",
+      "class": "templeos"
+    },
+    {
+      "key": "templeos",
+      "class": "templeos"
+    },
+    {
+      "key": "Temple-OS",
+      "class": "templeos"
+    },
+    {
+      "key": "temple-os",
+      "class": "templeos"
+    },
+    {
+      "key": "Temple OS",
+      "class": "templeos"
+    },
+    {
+      "key": "temple os",
+      "class": "templeos"
+    },
+    {
+      "key": "Temple_OS",
+      "class": "templeos"
+    },
+    {
+      "key": "temple_os",
+      "class": "templeos"
+    },
+    {
+      "key": "Kolibri",
+      "class": "kolibrios"
+    },
+    {
+      "key": "kolibri",
+      "class": "kolibrios"
+    },
+    {
+      "key": "AROS",
+      "class": "aros"
+    },
+    {
+      "key": "Icaros",
+      "class": "aros"
+    },
+    {
+      "key": "icaros",
+      "class": "aros"
+    },
+    {
+      "key": "Menuet",
+      "class": "menuetos"
+    },
+    {
+      "key": "menuet",
+      "class": "menuetos"
+    },
+    {
+      "key": "Genode",
+      "class": "genode"
+    },
+    {
+      "key": "genode",
+      "class": "genode"
+    },
+    {
+      "key": "Hurd",
+      "class": "hurd"
+    },
+    {
+      "key": "hurd",
+      "class": "hurd"
+    },
+    {
+      "key": "Sculpt",
+      "class": "sculpt"
+    },
+    {
+      "key": "sculpt",
+      "class": "sculpt"
+    },
+    {
+      "key": "BSD",
+      "class": "bsd-generic"
+    },
+    {
+      "key": "bsd",
+      "class": "bsd-generic"
+    },
+    {
+      "key": "HyperV",
+      "class": "hyperv"
+    },
+    {
+      "key": "hyperv",
+      "class": "hyperv"
+    },
+    {
+      "key": "Hyper-V",
+      "class": "hyperv"
+    },
+    {
+      "key": "hyper-v",
+      "class": "hyperv"
+    },
+    {
+      "key": "Hyper V",
+      "class": "hyperv"
+    },
+    {
+      "key": "hyper v",
+      "class": "hyperv"
+    },
+    {
+      "key": "Hyper_V",
+      "class": "hyperv"
+    },
+    {
+      "key": "hyper_v",
+      "class": "hyperv"
+    },
+    {
+      "key": "vSphere",
+      "class": "vmware-vsphere"
+    },
+    {
+      "key": "vsphere",
+      "class": "vmware-vsphere"
+    },
+    {
+      "key": "VMware",
+      "class": "vmware-vsphere"
+    },
+    {
+      "key": "vmware",
+      "class": "vmware-vsphere"
+    },
+    {
+      "key": "WinRE",
+      "class": "windows-recovery"
+    },
+    {
+      "key": "WinRecovery",
+      "class": "windows-recovery"
+    },
+    {
+      "key": "winrecovery",
+      "class": "windows-recovery"
+    },
+    {
+      "key": "Sophos",
+      "class": "sophos"
+    },
+    {
+      "key": "sophos",
+      "class": "sophos"
+    },
+    {
+      "key": "Endian",
+      "class": "endian"
+    },
+    {
+      "key": "endian",
+      "class": "endian"
+    },
+    {
+      "key": "Untangle",
+      "class": "untangle"
+    },
+    {
+      "key": "untangle",
+      "class": "untangle"
+    },
+    {
+      "key": "FreeDOS",
+      "class": "freedos"
+    },
+    {
+      "key": "freedos",
+      "class": "freedos"
+    },
+    {
+      "key": "FDOS",
+      "class": "freedos"
+    },
+    {
+      "key": "ReactOS",
+      "class": "reactos"
+    },
+    {
+      "key": "reactos",
+      "class": "reactos"
+    },
+    {
+      "key": "Haiku",
+      "class": "haiku"
+    },
+    {
+      "key": "haiku",
+      "class": "haiku"
+    },
+    {
+      "key": "FydeOS",
+      "class": "fydeos"
+    },
+    {
+      "key": "fydeos",
+      "class": "fydeos"
+    },
+    {
+      "key": "Fyde",
+      "class": "fydeos"
+    },
+    {
+      "key": "fyde",
+      "class": "fydeos"
+    },
+    {
+      "key": "ChromeOS Flex",
+      "class": "chromeos-flex"
+    },
+    {
+      "key": "ChromeOS-Flex",
+      "class": "chromeos-flex"
+    },
+    {
+      "key": "ChromeOS_Flex",
+      "class": "chromeos-flex"
+    },
+    {
+      "key": "Chrome OS Flex",
+      "class": "chromeos-flex"
+    },
+    {
+      "key": "chromeosflex",
+      "class": "chromeos-flex"
+    },
+    {
+      "key": "ChromeOSFlex",
+      "class": "chromeos-flex"
+    },
+    {
+      "key": "chromeos_flex",
+      "class": "chromeos-flex"
+    },
+    {
+      "key": "chromeos-flex",
+      "class": "chromeos-flex"
+    },
+    {
+      "key": "CloudReady",
+      "class": "cloudready"
+    },
+    {
+      "key": "cloudready",
+      "class": "cloudready"
+    },
+    {
+      "key": "Cloudready",
+      "class": "cloudready"
+    },
+    {
+      "key": "Neverware",
+      "class": "cloudready"
+    },
+    {
+      "key": "neverware",
+      "class": "cloudready"
+    },
+    {
+      "key": "ChromiumOS",
+      "class": "chromiumos"
+    },
+    {
+      "key": "Chromium OS",
+      "class": "chromiumos"
+    },
+    {
+      "key": "Chromium_OS",
+      "class": "chromiumos"
+    },
+    {
+      "key": "chromiumos",
+      "class": "chromiumos"
+    },
+    {
+      "key": "chromium-os",
+      "class": "chromiumos"
+    },
+    {
+      "key": "Chromium-OS",
+      "class": "chromiumos"
+    },
+    {
+      "key": "Brunch",
+      "class": "brunch"
+    },
+    {
+      "key": "brunch",
+      "class": "brunch"
+    },
+    {
+      "key": "ChromeOS",
+      "class": "chromeos"
+    },
+    {
+      "key": "Chrome OS",
+      "class": "chromeos"
+    },
+    {
+      "key": "Chrome_OS",
+      "class": "chromeos"
+    },
+    {
+      "key": "chromeos",
+      "class": "chromeos"
+    },
+    {
+      "key": "chrome-os",
+      "class": "chromeos"
+    },
+    {
+      "key": "Chrome-OS",
+      "class": "chromeos"
+    },
+    {
+      "key": "BlissOS",
+      "class": "blissos"
+    },
+    {
+      "key": "Bliss-",
+      "class": "blissos"
+    },
+    {
+      "key": "Bliss_",
+      "class": "blissos"
+    },
+    {
+      "key": "blissos",
+      "class": "blissos"
+    },
+    {
+      "key": "PrimeOS",
+      "class": "primeos"
+    },
+    {
+      "key": "primeos",
+      "class": "primeos"
+    },
+    {
+      "key": "Prime OS",
+      "class": "primeos"
+    },
+    {
+      "key": "Android",
+      "class": "android-x86"
+    },
+    {
+      "key": "android",
+      "class": "android-x86"
+    },
+    {
+      "key": "BlissOS",
+      "class": "android-x86"
+    },
+    {
+      "key": "PrimeOS",
+      "class": "android-x86"
+    },
+    {
+      "key": "Bliss-",
+      "class": "android-x86"
+    },
+    {
+      "key": "Guix",
+      "class": "guix"
+    },
+    {
+      "key": "guix",
+      "class": "guix"
+    },
+    {
+      "key": "Slackel",
+      "class": "slackel"
+    },
+    {
+      "key": "slackel",
+      "class": "slackel"
+    },
+    {
+      "key": "Absolute",
+      "class": "absolute"
+    },
+    {
+      "key": "absolute",
+      "class": "absolute"
+    },
+    {
+      "key": "Porteus",
+      "class": "porteus"
+    },
+    {
+      "key": "porteus",
+      "class": "porteus"
+    },
+    {
+      "key": "CRUX",
+      "class": "crux"
+    },
+    {
+      "key": "Dragora",
+      "class": "dragora"
+    },
+    {
+      "key": "dragora",
+      "class": "dragora"
+    },
+    {
+      "key": "GoboLinux",
+      "class": "gobolinux"
+    },
+    {
+      "key": "gobolinux",
+      "class": "gobolinux"
+    },
+    {
+      "key": "Gobo",
+      "class": "gobolinux"
+    },
+    {
+      "key": "KaOS-",
+      "class": "kaos"
+    },
+    {
+      "key": "KaOS ",
+      "class": "kaos"
+    },
+    {
+      "key": "KaOS_",
+      "class": "kaos"
+    },
+    {
+      "key": "LFS",
+      "class": "lfs"
+    },
+    {
+      "key": "Linux-From-Scratch",
+      "class": "lfs"
+    },
+    {
+      "key": "linux-from-scratch",
+      "class": "lfs"
+    },
+    {
+      "key": "Linux From Scratch",
+      "class": "lfs"
+    },
+    {
+      "key": "linux from scratch",
+      "class": "lfs"
+    },
+    {
+      "key": "Linux_From_Scratch",
+      "class": "lfs"
+    },
+    {
+      "key": "linux_from_scratch",
+      "class": "lfs"
+    },
+    {
+      "key": "LinuxFromScratch",
+      "class": "lfs"
+    },
+    {
+      "key": "linuxfromscratch",
+      "class": "lfs"
+    },
+    {
+      "key": "Bedrock",
+      "class": "bedrock"
+    },
+    {
+      "key": "bedrock",
+      "class": "bedrock"
+    },
+    {
+      "key": "DSL-",
+      "class": "damnsmall"
+    },
+    {
+      "key": "DSL ",
+      "class": "damnsmall"
+    },
+    {
+      "key": "DSL_",
+      "class": "damnsmall"
+    },
+    {
+      "key": "Damn-Small",
+      "class": "damnsmall"
+    },
+    {
+      "key": "damn-small",
+      "class": "damnsmall"
+    },
+    {
+      "key": "Damn Small",
+      "class": "damnsmall"
+    },
+    {
+      "key": "damn small",
+      "class": "damnsmall"
+    },
+    {
+      "key": "Damn_Small",
+      "class": "damnsmall"
+    },
+    {
+      "key": "damn_small",
+      "class": "damnsmall"
+    },
+    {
+      "key": "SliTaz",
+      "class": "slitaz"
+    },
+    {
+      "key": "slitaz",
+      "class": "slitaz"
+    },
+    {
+      "key": "Slitaz",
+      "class": "slitaz"
+    },
+    {
+      "key": "Sabayon",
+      "class": "sabayon"
+    },
+    {
+      "key": "sabayon",
+      "class": "sabayon"
+    },
+    {
+      "key": "Calculate",
+      "class": "calculate"
+    },
+    {
+      "key": "calculate",
+      "class": "calculate"
+    },
+    {
+      "key": "CLD-",
+      "class": "calculate"
+    },
+    {
+      "key": "CLD ",
+      "class": "calculate"
+    },
+    {
+      "key": "CLD_",
+      "class": "calculate"
+    },
+    {
+      "key": "CLDX",
+      "class": "calculate"
+    },
+    {
+      "key": "Redcore",
+      "class": "redcore"
+    },
+    {
+      "key": "redcore",
+      "class": "redcore"
+    },
+    {
+      "key": "Funtoo",
+      "class": "funtoo"
+    },
+    {
+      "key": "funtoo",
+      "class": "funtoo"
+    },
+    {
+      "key": "NuTyX",
+      "class": "nutyx"
+    },
+    {
+      "key": "Adelie",
+      "class": "adelie"
+    },
+    {
+      "key": "adelie",
+      "class": "adelie"
+    },
+    {
+      "key": "Ad\u00e9lie",
+      "class": "adelie"
+    },
+    {
+      "key": "ad\u00e9lie",
+      "class": "adelie"
+    },
+    {
+      "key": "Venom",
+      "class": "venom"
+    },
+    {
+      "key": "ExTiX",
+      "class": "exton"
+    },
+    {
+      "key": "Exton",
+      "class": "exton"
+    },
+    {
+      "key": "BlackPanther",
+      "class": "blackpanther"
+    },
+    {
+      "key": "blackpanther",
+      "class": "blackpanther"
+    },
+    {
+      "key": "Black-Panther",
+      "class": "blackpanther"
+    },
+    {
+      "key": "black-panther",
+      "class": "blackpanther"
+    },
+    {
+      "key": "Black Panther",
+      "class": "blackpanther"
+    },
+    {
+      "key": "black panther",
+      "class": "blackpanther"
+    },
+    {
+      "key": "Black_Panther",
+      "class": "blackpanther"
+    },
+    {
+      "key": "black_panther",
+      "class": "blackpanther"
+    },
+    {
+      "key": "BlackLab",
+      "class": "blacklab"
+    },
+    {
+      "key": "blacklab",
+      "class": "blacklab"
+    },
+    {
+      "key": "Black-Lab",
+      "class": "blacklab"
+    },
+    {
+      "key": "black-lab",
+      "class": "blacklab"
+    },
+    {
+      "key": "Black Lab",
+      "class": "blacklab"
+    },
+    {
+      "key": "black lab",
+      "class": "blacklab"
+    },
+    {
+      "key": "Black_Lab",
+      "class": "blacklab"
+    },
+    {
+      "key": "black_lab",
+      "class": "blacklab"
+    },
+    {
+      "key": "Drauger",
+      "class": "drauger"
+    },
+    {
+      "key": "drauger",
+      "class": "drauger"
+    },
+    {
+      "key": "Endless",
+      "class": "endless"
+    },
+    {
+      "key": "endless",
+      "class": "endless"
+    },
+    {
+      "key": "eos-",
+      "class": "endless"
+    },
+    {
+      "key": "eos ",
+      "class": "endless"
+    },
+    {
+      "key": "eos_",
+      "class": "endless"
+    },
+    {
+      "key": "Murena",
+      "class": "murena"
+    },
+    {
+      "key": "murena",
+      "class": "murena"
+    },
+    {
+      "key": "e-os",
+      "class": "murena"
+    },
+    {
+      "key": "e os",
+      "class": "murena"
+    },
+    {
+      "key": "e_os",
+      "class": "murena"
+    },
+    {
+      "key": "rlxos",
+      "class": "rlxos"
+    },
+    {
+      "key": "iodeOS",
+      "class": "iodeos"
+    },
+    {
+      "key": "iodeos",
+      "class": "iodeos"
+    },
+    {
+      "key": "KDE-Linux",
+      "class": "kde-linux"
+    },
+    {
+      "key": "kde-linux",
+      "class": "kde-linux"
+    },
+    {
+      "key": "KDE Linux",
+      "class": "kde-linux"
+    },
+    {
+      "key": "kde linux",
+      "class": "kde-linux"
+    },
+    {
+      "key": "KDE_Linux",
+      "class": "kde-linux"
+    },
+    {
+      "key": "kde_linux",
+      "class": "kde-linux"
+    },
+    {
+      "key": "AerynOS",
+      "class": "aerynos"
+    },
+    {
+      "key": "aerynos",
+      "class": "aerynos"
+    },
+    {
+      "key": "Serpent-OS",
+      "class": "aerynos"
+    },
+    {
+      "key": "serpent-os",
+      "class": "aerynos"
+    },
+    {
+      "key": "Serpent OS",
+      "class": "aerynos"
+    },
+    {
+      "key": "serpent os",
+      "class": "aerynos"
+    },
+    {
+      "key": "Serpent_OS",
+      "class": "aerynos"
+    },
+    {
+      "key": "serpent_os",
+      "class": "aerynos"
+    },
+    {
+      "key": "SerpentOS",
+      "class": "aerynos"
+    },
+    {
+      "key": "serpentos",
+      "class": "aerynos"
+    },
+    {
+      "key": "ParticleOS",
+      "class": "particleos"
+    },
+    {
+      "key": "particleos",
+      "class": "particleos"
+    },
+    {
+      "key": "Talos",
+      "class": "talos"
+    },
+    {
+      "key": "talos",
+      "class": "talos"
+    },
+    {
+      "key": "Flatcar",
+      "class": "flatcar"
+    },
+    {
+      "key": "flatcar",
+      "class": "flatcar"
+    },
+    {
+      "key": "Kairos",
+      "class": "kairos"
+    },
+    {
+      "key": "kairos",
+      "class": "kairos"
+    },
+    {
+      "key": "Bottlerocket",
+      "class": "bottlerocket"
+    },
+    {
+      "key": "bottlerocket",
+      "class": "bottlerocket"
+    },
+    {
+      "key": "RancherOS",
+      "class": "rancheros"
+    },
+    {
+      "key": "rancheros",
+      "class": "rancheros"
+    },
+    {
+      "key": "k3os",
+      "class": "rancheros"
+    },
+    {
+      "key": "Harvester",
+      "class": "harvester"
+    },
+    {
+      "key": "harvester",
+      "class": "harvester"
+    },
+    {
+      "key": "oVirt",
+      "class": "ovirt"
+    },
+    {
+      "key": "ovirt",
+      "class": "ovirt"
+    },
+    {
+      "key": "SmartOS",
+      "class": "smartos"
+    },
+    {
+      "key": "smartos",
+      "class": "smartos"
+    },
+    {
+      "key": "ZimaOS",
+      "class": "zimaos"
+    },
+    {
+      "key": "zimaos",
+      "class": "zimaos"
+    },
+    {
+      "key": "CasaOS",
+      "class": "casaos"
+    },
+    {
+      "key": "casaos",
+      "class": "casaos"
+    },
+    {
+      "key": "YunoHost",
+      "class": "yunohost"
+    },
+    {
+      "key": "yunohost",
+      "class": "yunohost"
+    },
+    {
+      "key": "umbrelOS",
+      "class": "umbrel"
+    },
+    {
+      "key": "umbrelos",
+      "class": "umbrel"
+    },
+    {
+      "key": "Umbrel",
+      "class": "umbrel"
+    },
+    {
+      "key": "umbrel",
+      "class": "umbrel"
+    },
+    {
+      "key": "CloudLinux",
+      "class": "knopper-cloud"
+    },
+    {
+      "key": "cloudlinux",
+      "class": "knopper-cloud"
+    },
+    {
+      "key": "Pearl",
+      "class": "pearl"
+    },
+    {
+      "key": "Zephix",
+      "class": "zephix"
+    },
+    {
+      "key": "zephix",
+      "class": "zephix"
+    },
+    {
+      "key": "Tribblix",
+      "class": "tribblix"
+    },
+    {
+      "key": "tribblix",
+      "class": "tribblix"
+    },
+    {
+      "key": "Rescue",
+      "class": "rescue"
+    },
+    {
+      "key": "rescue",
+      "class": "rescue"
+    },
+    {
+      "key": "RESCUE",
+      "class": "rescue"
+    },
+    {
+      "key": "Recovery",
+      "class": "rescue"
+    },
+    {
+      "key": "recovery",
+      "class": "rescue"
+    },
+    {
+      "key": "Utility",
+      "class": "utilities"
+    },
+    {
+      "key": "utility",
+      "class": "utilities"
+    },
+    {
+      "key": "Utilities",
+      "class": "utilities"
+    },
+    {
+      "key": "utilities",
+      "class": "utilities"
+    },
+    {
+      "key": "Tools",
+      "class": "tools"
+    },
+    {
+      "key": "tools",
+      "class": "tools"
+    },
+    {
+      "key": "Toolkit",
+      "class": "tools"
+    },
+    {
+      "key": "toolkit",
+      "class": "tools"
+    },
+    {
+      "key": "Linux",
+      "class": "linux-generic"
+    },
+    {
+      "key": "linux",
+      "class": "linux-generic"
+    },
+    {
+      "key": "LINUX",
+      "class": "linux-generic"
+    }
+  ]
+}
