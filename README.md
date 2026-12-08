@@ -10,11 +10,11 @@ A fan-made design inspired by Nothing, Teenage Engineering and Braun. Not affili
 | ![Boot Sequence](ventoy-dot-boot-sequence/preview.png)<br>**Boot Sequence** | ![Minimal OLED](ventoy-dot-minimal-oled/preview.png)<br>**Minimal OLED** |
 | ![Menu](ventoy-dot-menu/preview.png)<br>**Menu** | |
 
-Previews are rendered by GRUB in a virtual machine. I have also tested the themes on real Ventoy hardware. If something looks wrong on your setup, please open an issue.
+I have tested the themes on real Ventoy hardware. If something looks wrong on your setup, please open an issue.
 
 ## Download
 
-Get a single theme ZIP, with `SHA256SUMS.txt` to check it, from the [Releases](../../releases) page, or clone the repo and copy a theme folder.
+Clone the repo or use Code, Download ZIP on GitHub, then copy one theme folder.
 
 ## Install
 
