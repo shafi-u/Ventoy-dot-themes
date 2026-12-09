@@ -2,14 +2,14 @@
 
 Five standalone themes for [Ventoy](https://www.ventoy.net). Black OLED look, dot matrix type, thin line work and one red accent. Each theme comes with 397 original icons for operating systems and tools, folder view, and menu names
 
-A fan-made design inspired by Nothing, Teenage Engineering and Braun. Not affiliated with or endorsed by Nothing Technology, Ventoy, Microsoft or any Linux distribution. All artwork is original, and systems are shown with dot matrix codes, not their logos.
+A fan-made design inspired by Nothing, Teenage Engineering and Braun. Not affiliated with or endorsed by Nothing Technology, Ventoy, Microsoft or any Linux distribution.
 
 | | |
 |---|---|
 | ![Glyph Core](ventoy-dot-glyph-core/preview.png)<br>**Glyph Core** | ![Engineering Blueprint](ventoy-dot-blueprint/preview.png)<br>**Engineering Blueprint** |
 | ![Boot Sequence](ventoy-dot-boot-sequence/preview.png)<br>**Boot Sequence** | ![Minimal OLED](ventoy-dot-minimal-oled/preview.png)<br>**Minimal OLED** |
-| ![Menu](ventoy-dot-menu/preview.png)<br>**Menu** | |
-
+| ![Menu](ventoy-dot-menu/preview.png)<br>**Menu** | ![Folders](extras/00_folders.png)<br>**Folders** |
+| | |
 ## Download
 
 Clone the repo or use Code, Download ZIP on GitHub, then copy one theme folder.
@@ -37,7 +37,6 @@ Ventoy data partition
 ├── Utilities/
 └── Other/
 ```
-
 ## Clean names
 
 Ventoy cannot hide file extensions globally, so each image needs an exact-path entry in `menu_alias`. The included `ventoy.json` already has one for a conventional file name per system, for example `/Linux/Fedora Silverblue.iso` shows as "Fedora Silverblue".
@@ -51,6 +50,13 @@ python3 ventoy_alias_scan.py E:\ --label "My-File.iso=Custom name"
 ```
 
 ## Icons
+
+397 original icons for operating systems and tools.
+
+| | |
+|---|---|
+| ![Icon Set 1](extras/icon_set1.png)<br>**Icon Set 1** | ![Icon Set 2](extras/icon_set2.png)<br>**Icon Set 2** |
+| | |
 
 `menu_class` matches part of the file name (case sensitive, first match wins) and picks an icon:
 
