@@ -1,6 +1,6 @@
 # Ventoy Dot
 
-Five standalone themes for [Ventoy](https://www.ventoy.net). Black OLED look, dot matrix type, thin line work and one red accent. Each theme comes with 397 original icons for operating systems and tools, folder view, and menu names without `.iso`.
+Five standalone themes for [Ventoy](https://www.ventoy.net). Black OLED look, dot matrix type, thin line work and one red accent. Each theme comes with 397 original icons for operating systems and tools, folder view, and menu names
 
 A fan-made design inspired by Nothing, Teenage Engineering and Braun. Not affiliated with or endorsed by Nothing Technology, Ventoy, Microsoft or any Linux distribution. All artwork is original, and systems are shown with dot matrix codes, not their logos.
 
