@@ -108,6 +108,7 @@ Fallback icons: ISO, IMG, WIM, VHD, VHDX, EFI, Tools, Utilities, Rescue, Unknown
 | Wrong text size | Use `ventoy.json` for 1080p and `ventoy_4k.json` for 4K. |
 | Full file names with `.iso` | The path in `menu_alias` must match exactly, including capitalisation. Run the scanner. |
 | Wrong icon | Put a more specific rule above the general one in `menu_class`. |
+| Files show instead of folders at the start | Folder view needs `"VTOY_DEFAULT_MENU_MODE": "1"` in `control`, which the included `ventoy.json` has. Check that the active `/ventoy/ventoy.json` still contains it (some tools overwrite the file), and that no ISOs sit in the top level of the partition. Press F3 in the Ventoy menu to switch between tree and list view. |
 | Stretched background | The artwork is 16:9. |
 
 ## Credits and licences
