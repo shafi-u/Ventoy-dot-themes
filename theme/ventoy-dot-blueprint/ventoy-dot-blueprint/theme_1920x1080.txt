@@ -1,0 +1,105 @@
+# VENTOY DOT V3  /  ENGINEERING BLUEPRINT  /  1920x1080
+# Fan-made design inspired by Nothing (Nothing Phone, Nothing OS, Nothing Ear). Original artwork, made for Ventoy only.
+desktop-image: "backgrounds/blueprint_1080.png"
+desktop-color: "#000000"
+title-text: ""
+message-font: "Inter Menu Regular 30"
+message-color: "#FFFFFF"
+message-bg-color: "#000000"
+
+# Ventoy menu tip plugin position
+menu-tip-left: "24%"
+menu-tip-top: "89%"
+menu-tip-color: "#CFCFCF"
+
++ boot_menu {
+  left = 24%
+  width = 52%
+  top = 30%
+  height = 56%
+  menu_pixmap_style = "ui/1080/menu_*.png"
+  item_font = "Inter Menu Regular 30"
+  selected_item_font = "Inter Menu Regular 30"
+  item_color = "#CFCFCF"
+  selected_item_color = "#000000"
+  item_height = 72
+  item_spacing = 6
+  item_padding = 0
+  icon_width = 64
+  icon_height = 64
+  item_icon_space = 22
+  item_pixmap_style = "ui/1080/item_*.png"
+  selected_item_pixmap_style = "ui/1080/select_*.png"
+  scrollbar = true
+  scrollbar_width = 6
+  scrollbar_thumb = "ui/1080/thumb_*.png"
+}
+
+# Countdown, visible only when a menu timeout is configured
++ label {
+  id = "__timeout__"
+  left = 24%
+  width = 52%
+  top = 87%
+  align = "center"
+  color = "#FFFFFF"
+  font = "Ventoy Dot Regular 21"
+  text = "AUTO BOOT IN %d"
+}
++ progress_bar {
+  id = "__timeout__"
+  left = 40%
+  width = 20%
+  top = 91%
+  height = 4
+  fg_color = "#FF3B30"
+  bg_color = "#222222"
+  border_color = "#222222"
+  show_text = false
+}
+
+# Ventoy hotkey line
++ hbox {
+  left = 36%
+  top = 95%
+  width = 60%
+  height = 26
+  + label { text = "@VTOY_HOTKEY_TIP@" color = "#CFCFCF" align = "left" font = "Inter Small Regular 17" }
+}
+
+# Ventoy boot mode indicators (blank unless the mode is active)
++ hbox {
+  left = 4%
+  top = 1%
+  width = 14%
+  height = 26
+  + label { text = "@VTOY_MEM_DISK@" color = "#FF3B30" align = "left" font = "Inter Small Regular 17" }
+}
++ hbox {
+  left = 20%
+  top = 1%
+  width = 14%
+  height = 26
+  + label { text = "@VTOY_ISO_RAW@" color = "#FF3B30" align = "left" font = "Inter Small Regular 17" }
+}
++ hbox {
+  left = 43%
+  top = 1%
+  width = 14%
+  height = 26
+  + label { text = "@VTOY_GRUB2_MODE@" color = "#FF3B30" align = "left" font = "Inter Small Regular 17" }
+}
++ hbox {
+  left = 66%
+  top = 1%
+  width = 14%
+  height = 26
+  + label { text = "@VTOY_WIMBOOT_MODE@" color = "#FF3B30" align = "left" font = "Inter Small Regular 17" }
+}
++ hbox {
+  left = 82%
+  top = 1%
+  width = 14%
+  height = 26
+  + label { text = "@VTOY_ISO_UEFI_DRV@" color = "#FF3B30" align = "left" font = "Inter Small Regular 17" }
+}
